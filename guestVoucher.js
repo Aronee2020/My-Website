@@ -19,34 +19,48 @@ const voucherBrands = {
             Kasaragod,Kerala - 671314<br>
             ☎ +91 9072219555<br>
             ✉ info@aronee.com
-        `
+        `,
+        policyName: "ARONEE TOURS & TRAVELS",
+        policyPhone: "9072219555",
+        policyEmail: "aroneepltd@gmail.com",
+        policyWebsite: "aronee.com",
+        policyThankYou: "Thank you for choosing Aronee Tours & Travels."
     },
 
-KBH: {
-    companyName: "KERALA BEKAL HOUSEBOAT",
-    introName: "Kerala Bekal Houseboat",
-    logo: "kbh-logo.png",
-    address: `
-        MALABAR INNOVATION ENTREPRENEURSHIP<br>
-        ZONE, MANGATTUPARAMBA, NEAR KANNUR<br>
-        UNIVERSITY CAMPUS, KALLIASSERI<br>
-        Kannur, Kerala - 670567
-    `
-},
+    KBH: {
+        companyName: "KERALA BEKAL HOUSEBOAT",
+        introName: "Kerala Bekal Houseboat",
+        logo: "kbh-logo.png",
+        address: `
+            MALABAR INNOVATION ENTREPRENEURSHIP<br>
+            ZONE, MANGATTUPARAMBA, NEAR KANNUR<br>
+            UNIVERSITY CAMPUS, KALLIASSERI<br>
+            Kannur, Kerala - 670567
+        `,
+        policyName: "KERALA BEKAL HOUSEBOAT NILESHWAR",
+        policyPhone: "9846957999",
+        policyEmail: "keralabekalhouseboat@gmail.com",
+        policyWebsite: "keralabekalhouseboat.com",
+        policyThankYou: "Thank you for choosing Kerala Bekal Houseboat Nileshwar."
+    },
 
-Nileshwar: {
-    companyName: "NILESHWAR HOUSEBOAT",
-    introName: "Nileshwar Houseboat",
-    logo: "nileshwar-logo.png",
-    address: `
-        Houseboat Terminal<br>
-        Kottapuram, Nileshwar<br>
-        Kerala - 671314
-    `
-}
+    Nileshwar: {
+        companyName: "NILESHWAR HOUSEBOAT",
+        introName: "Nileshwar Houseboat",
+        logo: "nileshwar-logo.png",
+        address: `
+            Houseboat Terminal<br>
+            Kottapuram, Nileshwar<br>
+            Kerala - 671314
+        `,
+        policyName: "NILESHWAR HOUSEBOAT",
+        policyPhone: "9072219555",
+        policyEmail: "info@aronee.com",
+        policyWebsite: "nileshwarhouseboat.com",
+        policyThankYou: "Thank you for choosing Nileshwar Houseboat."
+    }
 
-};
-document.addEventListener("DOMContentLoaded", function () {
+};document.addEventListener("DOMContentLoaded", function () {
 
     // ==========================================
     // GET SAVED BOOKING
