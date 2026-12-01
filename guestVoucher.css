@@ -1459,3 +1459,20 @@ padding: 0;
         page-break-inside: avoid;
     }
 }
+.cancellationPolicyPage h2 {
+    text-align: center;
+    color: #155b38;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.cancellationPolicyPage > h3:not(.policySectionTitle) {
+    display: block;
+    text-align: center;
+    margin: 0 auto 15px auto;
+    background: none;
+    color: #087b5e;
+    padding: 0;
+    border-radius: 0;
+    font-size: 16px;
+}
