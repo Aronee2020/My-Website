@@ -778,41 +778,67 @@ function loadPackageDetails(packageName){
     document.getElementById("termsList").innerHTML = termsHTML;
 
 }
+
 // ==========================================
-// PRINT BOTH VOUCHER + CANCELLATION POLICY
+// PRINT VOUCHER + CANCELLATION POLICY
 // ==========================================
 
-function printVoucher() {
+async function printVoucher() {
 
-    const booking = JSON.parse(localStorage.getItem("selectedBooking"));
+    const booking = JSON.parse(
+        localStorage.getItem("selectedBooking")
+    );
 
     if (!booking) {
         alert("Booking data not found.");
         return;
     }
 
+    if (typeof html2pdf === "undefined") {
+        alert("PDF library not loaded. Please try again.");
+        return;
+    }
+
     const bookingId = booking.bookingId || "Voucher";
+
     const guestName = (booking.guestName || "Guest")
         .replace(/[\\/:*?"<>|]/g, "_");
 
     const fileName = `${bookingId}-${guestName}.pdf`;
 
-    // Select both pages together
-    const element = document.createElement("div");
-
     const voucherPage = document.querySelector(".voucher");
-    const policyPage = document.querySelector(".cancellationPolicyPage");
+
+    const policyPage = document.querySelector(
+        ".cancellationPolicyPage"
+    );
 
     if (!voucherPage || !policyPage) {
         alert("Voucher or cancellation policy page not found.");
         return;
     }
 
-    element.appendChild(voucherPage.cloneNode(true));
-    element.appendChild(policyPage.cloneNode(true));
+    // Create PDF document wrapper
+
+    const element = document.createElement("div");
+
+    element.className = "pdfDocument";
+
+    // Add Guest Voucher - Page 1
+
+    element.appendChild(
+        voucherPage.cloneNode(true)
+    );
+
+    // Add Cancellation Policy - Page 2
+
+    element.appendChild(
+        policyPage.cloneNode(true)
+    );
 
     const opt = {
+
         margin: 0,
+
         filename: fileName,
 
         image: {
@@ -823,7 +849,8 @@ function printVoucher() {
         html2canvas: {
             scale: 2,
             useCORS: true,
-            scrollY: 0
+            scrollY: 0,
+            backgroundColor: "#ffffff"
         },
 
         jsPDF: {
@@ -833,14 +860,26 @@ function printVoucher() {
         },
 
         pagebreak: {
-            mode: ["css", "legacy"]
+            mode: ["css", "legacy"],
+            before: [".cancellationPolicyPage"]
         }
+
     };
 
-    html2pdf()
-        .set(opt)
-        .from(element)
-        .save();
+    try {
+
+        await html2pdf()
+            .set(opt)
+            .from(element)
+            .save();
+
+    } catch (error) {
+
+        console.error("PDF generation error:", error);
+
+        alert("Unable to generate PDF. Please try again.");
+
+    }
 
 }
 function closeVoucher() {
