@@ -1374,3 +1374,35 @@ padding: 0;
 .cancellationPolicyPage h2 {
     text-align: center;
     color: #155b38;
+
+.cancellationTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 13px;
+    table-layout: fixed;
+}
+
+.cancellationTable th {
+    background: #087f65;
+    color: white;
+    text-align: left;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.cancellationTable td {
+    padding: 9px 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.cancellationTable th:first-child,
+.cancellationTable td:first-child {
+    width: 65%;
+}
+
+.cancellationTable th:last-child,
+.cancellationTable td:last-child {
+    width: 35%;
+}
