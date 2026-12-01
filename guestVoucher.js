@@ -779,7 +779,7 @@ function loadPackageDetails(packageName){
 
 }
 // ==========================================
-// Print Voucher
+// PRINT BOTH VOUCHER + CANCELLATION POLICY
 // ==========================================
 
 function printVoucher() {
@@ -797,52 +797,50 @@ function printVoucher() {
 
     const fileName = `${bookingId}-${guestName}.pdf`;
 
-    const element = document.querySelector(".voucher");
+    // Select both pages together
+    const element = document.createElement("div");
 
-    // Save original styles
-    const oldMargin = element.style.margin;
-    const oldWidth = element.style.width;
-    const oldMinHeight = element.style.minHeight;
-    const oldBoxShadow = element.style.boxShadow;
+    const voucherPage = document.querySelector(".voucher");
+    const policyPage = document.querySelector(".cancellationPolicyPage");
 
-    // Apply PDF styles
-    element.style.margin = "0";
-    element.style.width = "210mm";
-    element.style.minHeight = "297mm";
-    element.style.boxShadow = "none";
+    if (!voucherPage || !policyPage) {
+        alert("Voucher or cancellation policy page not found.");
+        return;
+    }
+
+    element.appendChild(voucherPage.cloneNode(true));
+    element.appendChild(policyPage.cloneNode(true));
 
     const opt = {
-        margin: [0, 0, 0, 0],
+        margin: 0,
         filename: fileName,
+
         image: {
             type: "jpeg",
             quality: 1
         },
+
         html2canvas: {
             scale: 2,
             useCORS: true,
             scrollY: 0
         },
+
         jsPDF: {
             unit: "mm",
             format: "a4",
             orientation: "portrait"
+        },
+
+        pagebreak: {
+            mode: ["css", "legacy"]
         }
     };
 
     html2pdf()
         .set(opt)
         .from(element)
-        .save()
-        .then(() => {
-
-            // Restore original styles
-            element.style.margin = oldMargin;
-            element.style.width = oldWidth;
-            element.style.minHeight = oldMinHeight;
-            element.style.boxShadow = oldBoxShadow;
-
-        });
+        .save();
 
 }
 function closeVoucher() {
