@@ -208,13 +208,12 @@ Your Customer ID is : <b><span id="customerId"></span></b>
 
 </div>
 
+
 <!-- ================= PAYMENT + INSTRUCTIONS AREA ================= -->
 
 <div class="bottomVoucherSection">
 
-
-    <!-- ================= PAYMENT DETAILS ================= -->
-
+    <!-- PAYMENT DETAILS -->
     <div class="paymentColumn">
 
         <h3>💳 Payment Details</h3>
@@ -225,20 +224,21 @@ Your Customer ID is : <b><span id="customerId"></span></b>
                 <span class="label">Package Amount</span> :
                 <span id="packageAmount"></span>
             </p>
-<p id="taxLine" style="display:none;">
-    <strong>Tax</strong>
-    <span>:</span>
-    <span id="taxAmount"></span>
-</p>
+
+            <p id="taxLine" style="display:none;">
+                <strong>Tax</strong> :
+                <span id="taxAmount"></span>
+            </p>
+
             <p id="taxiChargesLine">
                 <span class="label">Transportation Charges</span> :
                 <span id="taxiCharges"></span>
             </p>
 
-<p id="accommodationChargesLine" style="display:none;">
-    <span class="label">Accommodation Charges</span> :
-    <span id="accommodationCharges"></span>
-</p>
+            <p id="accommodationChargesLine" style="display:none;">
+                <span class="label">Accommodation Charges</span> :
+                <span id="accommodationCharges"></span>
+            </p>
 
             <p id="totalAmountLine">
                 <span class="label">Total Amount</span> :
@@ -261,15 +261,11 @@ Your Customer ID is : <b><span id="customerId"></span></b>
             </p>
 
         </div>
-
     </div>
 
-
-    <!-- ================= INSTRUCTIONS + TERMS ================= -->
+    <!-- GUEST INSTRUCTIONS + TERMS -->
 
     <div class="instructionColumn">
-
-        <!-- Guest Instructions -->
 
         <div class="instructionBox">
 
@@ -278,9 +274,6 @@ Your Customer ID is : <b><span id="customerId"></span></b>
             <ul class="terms" id="instructionList"></ul>
 
         </div>
-
-
-        <!-- Terms & Conditions -->
 
         <div class="termsBox">
 
@@ -292,76 +285,90 @@ Your Customer ID is : <b><span id="customerId"></span></b>
 
     </div>
 
-</div>    <!-- ================= FOOTER ================= -->
+</div>
+
+<!-- ================= FOOTER - PAGE 1 ================= -->
+
 <div class="footer">
 
-<b id="voucherFooterCompany">
-ARONEE TOURS & TRAVELS PVT. LTD.
-</b>
+    <b id="voucherFooterCompany">
+        ARONEE TOURS & TRAVELS PVT. LTD.
+    </b>
 
-<br>
+    <br>
 
-Thank you for choosing us.
-
-We wish you a memorable cruise.
+    Thank you for choosing us.
+    We wish you a memorable cruise.
 
 </div>
-</div>
-<!-- ================= CANCELLATION POLICY PAGE ================= -->
+
+</div> <!-- END VOUCHER PAGE 1 -->
+
+
+<!-- ================= CANCELLATION POLICY - PAGE 2 ================= -->
 
 <div class="cancellationPolicyPage">
 
     <h2>CANCELLATION & REFUND POLICY</h2>
 
-  <h3 id="policyBrandName">KERALA BEKAL HOUSEBOAT NILESHWAR</h3>
+    <h3 id="policyBrandName">
+        KERALA BEKAL HOUSEBOAT NILESHWAR
+    </h3>
 
     <p class="policyIntro">
         We understand that travel plans can change.
         Please refer to the refund schedule below.
     </p>
 
+    <div class="policySectionTitle">Refund Schedule</div>
 
-<div class="policySectionTitle">Refund Schedule</div>
+    <table class="cancellationTable">
 
-<table class="cancellationTable">
-    <thead>
-        <tr>
-            <th>Cancellation Notice</th>
-            <th>Refund Amount</th>
-        </tr>
-    </thead>
+        <thead>
+            <tr>
+                <th>Cancellation Notice</th>
+                <th>Refund Amount</th>
+            </tr>
+        </thead>
 
-    <tbody>
-        <tr>
-            <td>15 days or more before travel</td>
-            <td>100% refund</td>
-        </tr>
-        <tr>
-            <td>10–14 days before travel</td>
-            <td>85% refund</td>
-        </tr>
-        <tr>
-            <td>7–9 days before travel</td>
-            <td>75% refund</td>
-        </tr>
-        <tr>
-            <td>5–6 days before travel</td>
-            <td>60% refund</td>
-        </tr>
-        <tr>
-            <td>3–4 days before travel</td>
-            <td>50% refund</td>
-        </tr>
-        <tr>
-            <td>2 days before travel</td>
-            <td>30% refund</td>
-        </tr>
-        <tr>
-            <td>0–1 day before travel / Same day</td>
-            <td>No refund</td>
-        </tr>
-    </tbody>
-</table>
+        <tbody>
+            <tr>
+                <td>15 days or more before travel</td>
+                <td>100% refund</td>
+            </tr>
+
+            <tr>
+                <td>10–14 days before travel</td>
+                <td>85% refund</td>
+            </tr>
+
+            <tr>
+                <td>7–9 days before travel</td>
+                <td>75% refund</td>
+            </tr>
+
+            <tr>
+                <td>5–6 days before travel</td>
+                <td>60% refund</td>
+            </tr>
+
+            <tr>
+                <td>3–4 days before travel</td>
+                <td>50% refund</td>
+            </tr>
+
+            <tr>
+                <td>2 days before travel</td>
+                <td>30% refund</td>
+            </tr>
+
+            <tr>
+                <td>0–1 day before travel / Same day</td>
+                <td>No refund</td>
+            </tr>
+        </tbody>
+
+    </table>
 
     <h3 class="policySectionTitle">Important Information</h3>
 
@@ -373,45 +380,60 @@ We wish you a memorable cruise.
 
     <h3 class="policySectionTitle">Contact & Booking Enquiries</h3>
 
-   <div class="policyContact">
-    <table class="contactTable">
-        <tbody>
-            <tr>
-                <td><b>PHONE</b></td>
-                <td id="policyPhone">9846957999</td>
-            </tr>
-            <tr>
-                <td><b>EMAIL</b></td>
-                <td id="policyEmail">keralabekalhouseboat@gmail.com</td>
-            </tr>
-            <tr>
-                <td><b>WEBSITE</b></td>
-                <td id="policyWebsite">keralabekalhouseboat.com</td>
-            </tr>
-        </tbody>
-    </table>
-</div>
+    <div class="policyContact">
 
-<div class="policyFooter" id="policyThankYou">
-    Thank you for choosing Kerala Bekal Houseboat Nileshwar.
-</div>
-</div>
+        <table class="contactTable">
+
+            <tbody>
+
+                <tr>
+                    <td><b>PHONE</b></td>
+                    <td id="policyPhone">9846957999</td>
+                </tr>
+
+                <tr>
+                    <td><b>EMAIL</b></td>
+                    <td id="policyEmail">keralabekalhouseboat@gmail.com</td>
+                </tr>
+
+                <tr>
+                    <td><b>WEBSITE</b></td>
+                    <td id="policyWebsite">keralabekalhouseboat.com</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <div class="policyFooter" id="policyThankYou">
+        Thank you for choosing Kerala Bekal Houseboat Nileshwar.
+    </div>
+
+</div> <!-- END CANCELLATION POLICY PAGE -->
+
+
+<!-- ================= SCRIPTS ================= -->
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
 <script type="module" src="guestVoucher.js"></script>
+
+
+<!-- ================= BUTTONS ================= -->
+
 <div class="buttonArea">
 
-<button onclick="printVoucher()">
- 📄 Download PDF
+    <button onclick="printVoucher()">
+        📄 Download PDF
+    </button>
 
-</button>
-
-<button onclick="closeVoucher()">
-
-❌ Close
-
-</button>
+    <button onclick="closeVoucher()">
+        ❌ Close
+    </button>
 
 </div>
-</body>
 
+</body>
 </html>
