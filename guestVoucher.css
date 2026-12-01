@@ -1545,3 +1545,67 @@ padding: 0;
     margin-top: 22px;
     font-size: 14px;
 }
+
+/* ==========================================
+   FINAL PDF PAGE LAYOUT FIX
+========================================== */
+
+.pdfDocument {
+    width: 210mm;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+}
+
+/* Guest voucher - Page 1 */
+
+.pdfDocument .voucher {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0;
+    box-sizing: border-box;
+    box-shadow: none;
+    border: none;
+    position: relative;
+}
+
+/* Do not force the complete payment section
+   onto another page if it needs more space */
+
+.pdfDocument .bottomVoucherSection {
+    page-break-inside: auto;
+    break-inside: auto;
+}
+
+/* Cancellation policy - new page */
+
+.pdfDocument .cancellationPolicyPage {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0;
+    box-sizing: border-box;
+    background: #ffffff;
+
+    page-break-before: always;
+    break-before: page;
+}
+
+/* Keep refund table together */
+
+.pdfDocument .cancellationTable {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+/* Keep contact table together */
+
+.pdfDocument .contactTable {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+/* Hide buttons in PDF */
+
+.pdfDocument .buttonArea {
+    display: none !important;
+}
