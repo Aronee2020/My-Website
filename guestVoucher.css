@@ -1513,3 +1513,35 @@ padding: 0;
     font-weight: 700;
     border-radius: 0;
 }
+/* CONTACT DETAILS TABLE */
+
+.contactTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.contactTable td {
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #333;
+}
+
+.contactTable td:first-child {
+    width: 25%;
+    color: #087b5e;
+    font-weight: 700;
+}
+
+.contactTable td:last-child {
+    width: 75%;
+}
+
+.policyFooter {
+    text-align: center;
+    color: #087b5e;
+    font-weight: 700;
+    margin-top: 22px;
+    font-size: 14px;
+}
