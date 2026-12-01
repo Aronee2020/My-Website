@@ -98,6 +98,15 @@ document.getElementById("voucherCompanyIntro").textContent =
 
 document.getElementById("voucherFooterCompany").textContent =
     selectedBrand.companyName;
+    // ==========================================
+// CANCELLATION POLICY BRAND DETAILS
+// ==========================================
+
+setValue("policyBrandName", selectedBrand.policyName);
+setValue("policyPhone", selectedBrand.policyPhone);
+setValue("policyEmail", selectedBrand.policyEmail);
+setValue("policyWebsite", selectedBrand.policyWebsite);
+setValue("policyThankYou", selectedBrand.policyThankYou);
 // ==========================================
     
 // HEADER GUEST NAME & CUSTOMER ID
