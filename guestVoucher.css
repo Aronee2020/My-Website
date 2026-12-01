@@ -1353,3 +1353,24 @@ padding: 0;
 #totalAmountLine {
     margin-top: 10px;
 }
+/* =====================================
+   CANCELLATION POLICY - SECOND PDF PAGE
+===================================== */
+
+.cancellationPolicyPage {
+    width: 210mm;
+    min-height: 297mm;
+    box-sizing: border-box;
+    padding: 25mm 20mm;
+    margin: 0 auto;
+    background: #ffffff;
+    color: #333;
+    font-family: Arial, sans-serif;
+
+    page-break-before: always;
+    break-before: page;
+}
+
+.cancellationPolicyPage h2 {
+    text-align: center;
+    color: #155b38;
