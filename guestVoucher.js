@@ -784,6 +784,7 @@ function loadPackageDetails(packageName){
 // ==========================================
 
 
+
 async function printVoucher() {
 
     const booking = JSON.parse(
@@ -818,11 +819,35 @@ async function printVoucher() {
     const element = document.createElement("div");
     element.className = "pdfDocument";
 
-    // Complete voucher, including green footer
-    element.appendChild(voucherPage.cloneNode(true));
+    // Add voucher without any footer
+    const voucherClone = voucherPage.cloneNode(true);
+    const oldFooter = voucherClone.querySelector(".footer");
 
-    // Cancellation policy immediately after voucher
-    element.appendChild(policyPage.cloneNode(true));
+    if (oldFooter) {
+        oldFooter.remove();
+    }
+
+    element.appendChild(voucherClone);
+
+    // Add cancellation policy
+    const policyClone = policyPage.cloneNode(true);
+
+    // Add the green footer at the end of cancellation policy
+    const footer = document.createElement("div");
+    footer.className = "footer";
+
+    footer.innerHTML = `
+        <b id="voucherFooterCompany">
+            ARONEE TOURS & TRAVELS PVT. LTD.
+        </b>
+        <br>
+        Thank you for choosing us.
+        We wish you a memorable cruise.
+    `;
+
+    policyClone.appendChild(footer);
+
+    element.appendChild(policyClone);
 
     const opt = {
         margin: 0,
