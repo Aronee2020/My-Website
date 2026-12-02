@@ -818,6 +818,10 @@ async function printVoucher() {
 
     const element = document.createElement("div");
     element.className = "pdfDocument";
+    element.style.width = "210mm";
+element.style.margin = "0";
+element.style.padding = "0";
+element.style.boxSizing = "border-box";
 
     // Add voucher without any footer
     const voucherClone = voucherPage.cloneNode(true);
@@ -843,7 +847,7 @@ element.appendChild(policyClone);
         },
 
         html2canvas: {
-            scale: 2,
+            scale: 1.5,
             useCORS: true,
             scrollY: 0,
             backgroundColor: "#ffffff"
