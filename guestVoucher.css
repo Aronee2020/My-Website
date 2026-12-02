@@ -1626,20 +1626,37 @@ padding: 0;
     display: none !important;
 }
 
+
 /* ==========================================
-   FINAL CANCELLATION POLICY FOOTER POSITION
+   FINAL PDF POLICY AND FOOTER POSITION
 ========================================== */
 
 .pdfDocument .cancellationPolicyPage {
+    width: 210mm;
+    min-height: 297mm;
+    height: auto;
+    margin: 0;
+    padding: 25mm 20mm;
+    box-sizing: border-box;
+    background: #ffffff;
+
     display: flex;
     flex-direction: column;
+
+    page-break-before: auto !important;
+    break-before: auto !important;
 }
 
 .pdfDocument .cancellationPolicyPage .footer {
     margin-top: auto;
     flex-shrink: 0;
+    width: 100%;
+    position: relative;
     page-break-inside: avoid;
     break-inside: avoid;
-    width: 100%;
 }
 
+.pdfDocument .voucher {
+    page-break-after: auto !important;
+    break-after: auto !important;
+}
