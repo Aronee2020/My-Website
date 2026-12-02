@@ -1449,11 +1449,18 @@ padding: 0;
     font-size: 13px;
 }
 
+
 @media print {
     .cancellationPolicyPage {
         page-break-before: auto !important;
         break-before: auto !important;
     }
+
+    .cancellationTable {
+        page-break-inside: avoid;
+    }
+}
+
 
     .cancellationTable {
         page-break-inside: avoid;
@@ -1584,9 +1591,12 @@ padding: 0;
 
 /* Cancellation policy follows voucher naturally */
 
+
 .pdfDocument .cancellationPolicyPage {
     width: 210mm;
-    min-height: 297mm;
+    min-height: 0;
+    height: auto;
+    padding: 25mm 20mm;
     margin: 0;
     box-sizing: border-box;
     background: #ffffff;
@@ -1594,6 +1604,7 @@ padding: 0;
     page-break-before: auto !important;
     break-before: auto !important;
 }
+
 
 /* Keep refund table together */
 
@@ -1614,19 +1625,21 @@ padding: 0;
 .pdfDocument .buttonArea {
     display: none !important;
 }
+
 /* ==========================================
-   FINAL VOUCHER FOOTER POSITION
+   FINAL CANCELLATION POLICY FOOTER POSITION
 ========================================== */
 
-.pdfDocument .voucher .footer {
-    position: static !important;
+.pdfDocument .cancellationPolicyPage {
+    display: flex;
+    flex-direction: column;
+}
+
+.pdfDocument .cancellationPolicyPage .footer {
+    margin-top: auto;
+    flex-shrink: 0;
     page-break-inside: avoid;
     break-inside: avoid;
-    display: block;
     width: 100%;
 }
 
-.pdfDocument .voucher {
-    page-break-after: auto !important;
-    break-after: auto !important;
-}
