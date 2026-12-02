@@ -1633,7 +1633,7 @@ padding: 0;
 
 .pdfDocument .cancellationPolicyPage {
     width: 210mm;
-    mmin-height: 296mm;
+    min-height: 296mm;
     height: auto;
     margin: 0;
     padding: 25mm 20mm;
