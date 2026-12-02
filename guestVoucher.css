@@ -1558,105 +1558,120 @@ padding: 0;
     font-size: 14px;
 }
 
-/* ==========================================
-   FINAL PDF PAGE LAYOUT FIX
-========================================== */
+/* =========================================================
+   FINAL PDF LAYOUT - ARONEE GUEST VOUCHER
+========================================================= */
 
 .pdfDocument {
     width: 210mm;
     margin: 0;
     padding: 0;
     background: #ffffff;
+    box-sizing: border-box;
 }
 
-/* Guest voucher - Page 1 */
+/* GUEST VOUCHER - PAGE 1 */
 
 .pdfDocument .voucher {
     width: 210mm;
-    min-height: 297mm;
+    min-height: 0;
+    height: auto;
     margin: 0;
+    padding: 8mm 10mm;
     box-sizing: border-box;
-    box-shadow: none;
     border: none;
+    box-shadow: none;
     position: relative;
+    page-break-after: always;
+    break-after: page;
 }
 
-/* Do not force the complete payment section
-   onto another page if it needs more space */
+/* Allow voucher sections to use the available space */
 
 .pdfDocument .bottomVoucherSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    width: 100%;
+    margin-top: 8px;
     page-break-inside: auto;
     break-inside: auto;
 }
 
-/* Cancellation policy follows voucher naturally */
+.pdfDocument .paymentColumn,
+.pdfDocument .instructionColumn,
+.pdfDocument .instructionBox,
+.pdfDocument .termsBox,
+.pdfDocument .paymentDetails {
+    page-break-inside: auto;
+    break-inside: auto;
+}
 
+/* Compact spacing to help voucher fit on one A4 page */
+
+.pdfDocument h3 {
+    margin-top: 5px;
+    margin-bottom: 4px;
+    font-size: 11px;
+}
+
+.pdfDocument .guestDetails p,
+.pdfDocument .paymentDetails p {
+    margin: 3px 0;
+    font-size: 9px;
+}
+
+.pdfDocument .terms {
+    font-size: 8px;
+    line-height: 1.25;
+    padding-left: 15px;
+}
+
+.pdfDocument .detailsTable {
+    font-size: 8px;
+}
+
+.pdfDocument .detailsTable th,
+.pdfDocument .detailsTable td {
+    padding: 4px;
+}
+
+/* CANCELLATION POLICY - PAGE 2 */
 
 .pdfDocument .cancellationPolicyPage {
     width: 210mm;
-    min-height: 0;
+    min-height: 297mm;
     height: auto;
-    padding: 25mm 20mm;
     margin: 0;
+    padding: 15mm 18mm 10mm;
     box-sizing: border-box;
     background: #ffffff;
-
-    page-break-before: auto !important;
-    break-before: auto !important;
+    display: flex;
+    flex-direction: column;
+    page-break-before: always;
+    break-before: page;
 }
 
+/* Keep tables together */
 
-/* Keep refund table together */
-
-.pdfDocument .cancellationTable {
-    page-break-inside: avoid;
-    break-inside: avoid;
-}
-
-/* Keep contact table together */
-
+.pdfDocument .cancellationTable,
 .pdfDocument .contactTable {
     page-break-inside: avoid;
     break-inside: avoid;
 }
 
-/* Hide buttons in PDF */
-
-.pdfDocument .buttonArea {
-    display: none !important;
-}
-
-
-/* ==========================================
-   FINAL PDF POLICY AND FOOTER POSITION
-========================================== */
-
-.pdfDocument .cancellationPolicyPage {
-    width: 210mm;
-    min-height: 296mm;
-    height: auto;
-    margin: 0;
-    padding: 25mm 20mm;
-    box-sizing: border-box;
-    background: #ffffff;
-
-    display: flex;
-    flex-direction: column;
-
-    page-break-before: auto !important;
-    break-before: auto !important;
-}
+/* Keep green footer at bottom of policy page */
 
 .pdfDocument .cancellationPolicyPage .footer {
     margin-top: auto;
     flex-shrink: 0;
     width: 100%;
-    position: relative;
     page-break-inside: avoid;
     break-inside: avoid;
 }
 
-.pdfDocument .voucher {
-    page-break-after: auto !important;
-    break-after: auto !important;
+/* Hide buttons */
+
+.pdfDocument .buttonArea {
+    display: none !important;
 }
