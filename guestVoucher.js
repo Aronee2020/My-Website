@@ -861,7 +861,7 @@ element.appendChild(policyClone);
 
 pagebreak: {
     mode: ["css"],
-    avoid: [".footer", ".cancellationTable", ".contactTable"]
+    before: [".cancellationPolicyPage"]
 }
     };
 
