@@ -855,9 +855,10 @@ element.appendChild(policyClone);
             orientation: "portrait"
         },
 
-        pagebreak: {
-            mode: ["css", "legacy"]
-        }
+pagebreak: {
+    mode: ["css"],
+    avoid: [".footer", ".cancellationTable", ".contactTable"]
+}
     };
 
     try {
