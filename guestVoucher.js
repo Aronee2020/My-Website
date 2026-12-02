@@ -829,26 +829,10 @@ async function printVoucher() {
 
     element.appendChild(voucherClone);
 
-    // Add cancellation policy
-    const policyClone = policyPage.cloneNode(true);
+    // Add cancellation policy with its existing green footer
+const policyClone = policyPage.cloneNode(true);
 
-    // Add the green footer at the end of cancellation policy
-    const footer = document.createElement("div");
-    footer.className = "footer";
-
-    footer.innerHTML = `
-        <b id="voucherFooterCompany">
-            ARONEE TOURS & TRAVELS PVT. LTD.
-        </b>
-        <br>
-        Thank you for choosing us.
-        We wish you a memorable cruise.
-    `;
-
-    policyClone.appendChild(footer);
-
-    element.appendChild(policyClone);
-
+element.appendChild(policyClone);
     const opt = {
         margin: 0,
         filename: fileName,
