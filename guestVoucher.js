@@ -837,6 +837,12 @@ element.style.boxSizing = "border-box";
 const policyClone = policyPage.cloneNode(true);
 
 element.appendChild(policyClone);
+    document.body.appendChild(element);
+
+console.log("PDF content height:", element.scrollHeight);
+console.log("PDF content height in mm:",
+    element.scrollHeight * 25.4 / 96
+);
     const opt = {
         margin: 0,
         filename: fileName,
@@ -860,8 +866,7 @@ element.appendChild(policyClone);
         },
 
 pagebreak: {
-    mode: ["css"],
-    avoid: [".footer", ".cancellationTable", ".contactTable"]
+    mode: ["avoid-all", "css"]
 }
     };
 
