@@ -783,6 +783,7 @@ function loadPackageDetails(packageName){
 // PRINT VOUCHER + CANCELLATION POLICY
 // ==========================================
 
+
 async function printVoucher() {
 
     const booking = JSON.parse(
@@ -807,38 +808,24 @@ async function printVoucher() {
     const fileName = `${bookingId}-${guestName}.pdf`;
 
     const voucherPage = document.querySelector(".voucher");
-
-    const policyPage = document.querySelector(
-        ".cancellationPolicyPage"
-    );
+    const policyPage = document.querySelector(".cancellationPolicyPage");
 
     if (!voucherPage || !policyPage) {
         alert("Voucher or cancellation policy page not found.");
         return;
     }
 
-    // Create PDF document wrapper
-
     const element = document.createElement("div");
-
     element.className = "pdfDocument";
 
-    // Add Guest Voucher - Page 1
+    // Complete voucher, including green footer
+    element.appendChild(voucherPage.cloneNode(true));
 
-    element.appendChild(
-        voucherPage.cloneNode(true)
-    );
-
-    // Add Cancellation Policy - Page 2
-
-    element.appendChild(
-        policyPage.cloneNode(true)
-    );
+    // Cancellation policy immediately after voucher
+    element.appendChild(policyPage.cloneNode(true));
 
     const opt = {
-
         margin: 0,
-
         filename: fileName,
 
         image: {
@@ -860,27 +847,20 @@ async function printVoucher() {
         },
 
         pagebreak: {
-            mode: ["css", "legacy"],
-            before: [".cancellationPolicyPage"]
+            mode: ["css", "legacy"]
         }
-
     };
 
     try {
-
         await html2pdf()
             .set(opt)
             .from(element)
             .save();
 
     } catch (error) {
-
         console.error("PDF generation error:", error);
-
         alert("Unable to generate PDF. Please try again.");
-
     }
-
 }
 function closeVoucher() {
     window.close();
