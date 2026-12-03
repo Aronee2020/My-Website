@@ -1637,8 +1637,8 @@ padding: 0;
     background: #ffffff;
     display: flex;
     flex-direction: column;
-    page-break-before: always;
-    break-before: page;
+    page-break-before: auto;
+break-before: auto;
 }
 
 /* Keep tables together */
