@@ -1819,3 +1819,41 @@ padding: 0;
     page-break-inside: avoid;
     break-inside: avoid;
 }
+/* =========================================
+   SLIGHTLY LARGER PRINTED FONT
+   FONT SIZE ONLY - KEEP EXISTING LAYOUT
+========================================= */
+
+/* Guest Information */
+.pdfDocument .guestDetails p {
+    font-size: 11px !important;
+}
+
+/* Payment Details */
+.pdfDocument .paymentDetails p {
+    font-size: 11px !important;
+}
+
+/* Voucher table text */
+.pdfDocument .detailsTable th,
+.pdfDocument .detailsTable td {
+    font-size: 10px !important;
+}
+
+/* Instructions and Terms */
+.pdfDocument .instructionBox .terms li,
+.pdfDocument .termsBox .terms li {
+    font-size: 10px !important;
+}
+
+/* Cancellation Policy - Sections 1 to 7 */
+.pdfDocument .policyClause p,
+.pdfDocument .policyClause ul,
+.pdfDocument .policyClause li {
+    font-size: 12px !important;
+}
+
+/* Cancellation Policy section headings */
+.pdfDocument .policyClause h3 {
+    font-size: 12px !important;
+}
