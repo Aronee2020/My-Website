@@ -1703,3 +1703,16 @@ padding: 0;
 .pdfDocument .cancellationPolicyPage .contactTable td {
     padding: 4px 7px;
 }
+
+/* Further Reduce Contact & Booking Enquiries Table */
+
+.pdfDocument .cancellationPolicyPage .contactTable {
+    width: 65%;
+    margin: 6px auto;
+    font-size: 9px;
+}
+
+.pdfDocument .cancellationPolicyPage .contactTable th,
+.pdfDocument .cancellationPolicyPage .contactTable td {
+    padding: 3px 5px;
+}
