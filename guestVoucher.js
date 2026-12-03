@@ -860,8 +860,7 @@ element.appendChild(policyClone);
         },
 
 pagebreak: {
-    mode: ["css"],
-    before: [".cancellationPolicyPage"]
+    mode: ["css"]
 }
     };
 
