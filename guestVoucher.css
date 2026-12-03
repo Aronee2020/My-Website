@@ -1449,26 +1449,15 @@ padding: 0;
     font-size: 13px;
 }
 
-
 @media print {
     .cancellationPolicyPage {
-        page-break-before: auto !important;
-        break-before: auto !important;
+        page-break-before: auto;
+        break-before: auto;
     }
 
     .cancellationTable {
         page-break-inside: avoid;
-    }
-}
-
-
-    .cancellationTable {
-        page-break-inside: avoid;
-    }
-}
-
-    .cancellationTable {
-        page-break-inside: avoid;
+        break-inside: avoid;
     }
 }
 .cancellationPolicyPage h2 {
