@@ -1766,3 +1766,13 @@ padding: 0;
     margin-top: 8px;
     margin-bottom: 6px;
 }
+
+/* FORCE SECTION 5 TO START ON PAGE 3 */
+
+.pdfDocument .page3Start {
+    page-break-before: always !important;
+    break-before: page !important;
+    padding-top: 12mm;
+    margin-top: 0;
+    display: block;
+}
