@@ -1752,3 +1752,17 @@ padding: 0;
 .pdfDocument .policyClause li {
     margin-bottom: 2px;
 }
+
+/* Better spacing at the end of Page 2 and start of Page 3 */
+
+.pdfDocument .policyClause {
+    margin-top: 14px;
+    margin-bottom: 14px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+.pdfDocument .policyClause h3 {
+    margin-top: 8px;
+    margin-bottom: 6px;
+}
