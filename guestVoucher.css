@@ -1689,3 +1689,17 @@ padding: 0;
 .cancellationPolicyPage .cancellationTable td {
     padding: 6px 8px;
 }
+
+/* Smaller Contact & Booking Enquiries Table */
+
+.pdfDocument .cancellationPolicyPage .contactTable {
+    width: 75%;
+    margin: 8px auto;
+    font-size: 10px;
+    border-collapse: collapse;
+}
+
+.pdfDocument .cancellationPolicyPage .contactTable th,
+.pdfDocument .cancellationPolicyPage .contactTable td {
+    padding: 4px 7px;
+}
