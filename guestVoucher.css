@@ -1635,7 +1635,8 @@ padding: 0;
     padding: 15mm 18mm 10mm;
     box-sizing: border-box;
     background: #ffffff;
-    display: block;
+    display: flex;
+   flex-direction: column;
     page-break-before: auto;
     break-before: auto;
 }
