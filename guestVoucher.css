@@ -1675,3 +1675,17 @@ padding: 0;
 .pdfDocument .buttonArea {
     display: none !important;
 }
+
+/* Smaller Refund Policy Table Only */
+
+.cancellationPolicyPage .cancellationTable {
+    width: 85%;
+    margin: 10px auto;
+    font-size: 11px;
+    border-collapse: collapse;
+}
+
+.cancellationPolicyPage .cancellationTable th,
+.cancellationPolicyPage .cancellationTable td {
+    padding: 6px 8px;
+}
