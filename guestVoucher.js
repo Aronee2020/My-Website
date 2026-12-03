@@ -808,13 +808,13 @@ async function printVoucher() {
 
     const fileName = `${bookingId}-${guestName}.pdf`;
 
-    const voucherPage = document.querySelector(".voucher");
-    const policyPage = document.querySelector(".cancellationPolicyPage");
+const voucherPage = document.querySelector(".voucher");
+const policyPages = document.querySelectorAll(".cancellationPolicyPage");
 
-    if (!voucherPage || !policyPage) {
-        alert("Voucher or cancellation policy page not found.");
-        return;
-    }
+if (!voucherPage || policyPages.length === 0) {
+    alert("Voucher or cancellation policy page not found.");
+    return;
+}
 
     const element = document.createElement("div");
     element.className = "pdfDocument";
@@ -833,10 +833,11 @@ element.style.boxSizing = "border-box";
 
     element.appendChild(voucherClone);
 
-    // Add cancellation policy with its existing green footer
-const policyClone = policyPage.cloneNode(true);
-
-element.appendChild(policyClone);
+// Add both cancellation policy pages
+policyPages.forEach(function (policyPage) {
+    const policyClone = policyPage.cloneNode(true);
+    element.appendChild(policyClone);
+});
     const opt = {
         margin: 0,
         filename: fileName,
