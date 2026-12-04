@@ -3669,3 +3669,10 @@ padding: 0;
 .pdfDocument .policyClause h3 {
     font-size: 12px !important;
 }
+/* Space at the beginning of each new printed page */
+@media print {
+    .pdfDocument .cancellationPolicyPage {
+        padding-top: 15mm;
+        box-sizing: border-box;
+    }
+}
