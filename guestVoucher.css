@@ -1755,16 +1755,6 @@ padding: 0;
     margin-bottom: 6px;
 }
 
-/* FORCE SECTION 5 TO START ON PAGE 3 */
-
-.pdfDocument .page3Start {
-    page-break-before: always !important;
-    break-before: page !important;
-    padding-top: 12mm;
-    margin-top: 0;
-    display: block;
-}
-
 /* Keep all cancellation policy text the same size */
 
 .pdfDocument .policyClause p,
@@ -3559,46 +3549,6 @@ padding: 0;
     line-height: 1.4;
 }
 /* =========================================
-   FINAL PDF - THREE PAGE LAYOUT
-========================================= */
-
-.pdfDocument .policyPageTwo,
-.pdfDocument .policyPageThree {
-    width: 210mm;
-    height: 296mm;
-    min-height: 296mm;
-    margin: 0;
-    padding: 15mm 18mm 10mm;
-    box-sizing: border-box;
-    background: #ffffff;
-    page-break-inside: avoid;
-    break-inside: avoid;
-}
-
-/* PAGE 2 */
-
-.pdfDocument .policyPageTwo {
-    display: block;
-    page-break-after: always;
-    break-after: page;
-}
-
-/* PAGE 3 */
-
-.pdfDocument .policyPageThree {
-    display: flex;
-    flex-direction: column;
-}
-
-/* GREEN FOOTER AT THE BOTTOM OF PAGE 3 */
-
-.pdfDocument .policyPageThree .footer {
-    margin-top: auto;
-    flex-shrink: 0;
-    width: 100%;
-    page-break-inside: avoid;
-    break-inside: avoid;
-}/* =========================================
    FINAL PDF - CONTINUOUS VOUCHER AND POLICY
 ========================================= */
 
