@@ -3626,3 +3626,22 @@ padding: 0;
         box-sizing: border-box;
     }
 }
+/* ==========================================
+   FINAL FIX - CANCELLATION POLICY PAGE BREAKS
+========================================== */
+
+/* Start cancellation policy after the voucher */
+.pdfDocument .policyPageTwo {
+    page-break-before: always !important;
+    break-before: page !important;
+    padding: 15mm 18mm 10mm !important;
+    box-sizing: border-box;
+}
+
+/* Start remaining policy on a fresh page */
+.pdfDocument .policyPageThree {
+    page-break-before: always !important;
+    break-before: page !important;
+    padding: 15mm 18mm 10mm !important;
+    box-sizing: border-box;
+}
