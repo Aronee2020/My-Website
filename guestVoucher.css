@@ -1778,6 +1778,1786 @@ padding: 0;
     font-size: 11px !important;
     line-height: 1.4;
 }
+/* =========================================================
+   ARONEE TOURS & TRAVELS PVT. LTD.
+   PROFESSIONAL GUEST VOUCHER
+   A4 PRINT / PDF DESIGN
+========================================================= */
+
+
+/* =========================================================
+   BASIC RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eeeeee;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: #1f2937;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   MAIN A4 VOUCHER
+========================================================= */
+
+.voucher {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    padding: 12mm 12mm 10mm 12mm;
+
+    background: #ffffff;
+
+    border: 1px solid #d8d8d8;
+
+    box-shadow:
+        0 4px 20px rgba(0, 0, 0, 0.12);
+
+    position: relative;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.topHeader {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr 1.35fr;
+    align-items: center;
+
+    min-height: 95px;
+
+    padding-bottom: 10px;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-right: 15px;
+}
+
+.logo img {
+    width: 145px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   OUR SERVICES
+========================================================= */
+
+.services {
+    border-left: 2px solid #0b6650;
+    border-right: 2px solid #0b6650;
+
+    padding: 0 18px;
+
+    min-height: 75px;
+}
+
+.services b {
+    display: inline-block;
+
+    background: #087b5e;
+    color: #ffffff;
+
+    padding: 5px 18px;
+
+    border-radius: 18px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    margin-bottom: 7px;
+}
+
+.services ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.services li {
+    position: relative;
+
+    padding-left: 16px;
+    margin: 2px 0;
+
+    font-size: 11px;
+    color: #24332f;
+}
+
+.services li::before {
+    content: "•";
+
+    position: absolute;
+    left: 2px;
+
+    color: #087b5e;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   OFFICE DETAILS
+========================================================= */
+
+.office {
+    text-align: right;
+
+    padding-left: 15px;
+
+    font-size: 10.5px;
+    line-height: 1.55;
+
+    color: #28302f;
+}
+
+.office b {
+    color: #101828;
+
+    font-size: 13px;
+
+    line-height: 1.25;
+}
+
+
+/* =========================================================
+   GOLD HEADER LINE
+========================================================= */
+
+.yellowLine {
+    height: 4px;
+
+    width: 100%;
+
+    background: #f2b705;
+
+    margin: 3px 0 14px 0;
+
+    border-radius: 3px;
+}
+
+
+/* =========================================================
+   CONFIRMATION BOX
+========================================================= */
+
+.confirmBox {
+    width: 78%;
+
+    margin: 0 auto 16px auto;
+
+    padding: 10px 18px;
+
+    text-align: center;
+
+    background: #edf8ef;
+
+    border: 2px solid #198754;
+
+    border-radius: 9px;
+
+    color: #087b5e;
+
+    font-size: 20px;
+    font-weight: 800;
+
+    letter-spacing: 0.4px;
+}
+
+
+/* =========================================================
+   INTRODUCTION
+========================================================= */
+
+.introText {
+    margin: 7px 0;
+
+    color: #30363d;
+
+    font-size: 12.5px;
+
+    line-height: 1.6;
+
+    text-align: left;
+}
+
+.introText:first-letter {
+    color: #182230;
+}
+
+.introText b {
+    color: #123c33;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+h3 {
+    display: inline-block;
+
+    min-width: 185px;
+
+    margin: 12px 0 6px 0;
+    padding: 6px 20px;
+
+    background: #087b5e;
+
+    color: #ffffff;
+
+    border-radius: 7px 18px 18px 7px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    letter-spacing: 0.2px;
+
+    page-break-after: avoid;
+}
+
+
+/* =========================================================
+   GUEST INFORMATION
+========================================================= */
+
+.guestDetails {
+    width: 100%;
+
+    padding: 8px 14px 9px 14px;
+
+    background: #f4fbf6;
+
+    border: 1px solid #9bcdb9;
+
+    border-radius: 7px;
+
+    margin-bottom: 5px;
+}
+
+.guestDetails p {
+    margin: 5px 0;
+
+    line-height: 1.4;
+
+    font-size: 12.5px;
+}
+
+.guestDetails .label {
+    display: inline-block;
+
+    width: 145px;
+
+    font-weight: 600;
+
+    color: #202c2a;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   ALL TABLES
+========================================================= */
+
+.detailsTable {
+    width: 100%;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    margin: 2px 0 7px 0;
+
+    border: 1px solid #8eb6a6;
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    table-layout: fixed;
+
+    page-break-inside: avoid;
+}
+
+
+/* TABLE HEADER */
+
+.detailsTable th {
+    background: #edf8ef;
+
+    color: #16201d;
+
+    border-right: 1px solid #9fb9ad;
+    border-bottom: 1px solid #9fb9ad;
+
+    padding: 8px 6px;
+
+    text-align: center;
+
+    font-size: 11.5px;
+    font-weight: 700;
+
+    line-height: 1.25;
+}
+
+
+/* TABLE DATA */
+
+.detailsTable td {
+    background: #ffffff;
+
+    color: #202625;
+
+    border-right: 1px solid #aabdb5;
+    border-bottom: 1px solid #aabdb5;
+
+    padding: 8px 6px;
+
+    text-align: center;
+
+    font-size: 11.5px;
+
+    vertical-align: middle;
+
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+
+/* Remove final borders */
+
+.detailsTable th:last-child,
+.detailsTable td:last-child {
+    border-right: none;
+}
+
+.detailsTable tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   PACKAGE TABLE COLUMN WIDTHS
+========================================================= */
+
+.detailsTable th:nth-child(1),
+.detailsTable td:nth-child(1) {
+    width: 18%;
+}
+
+.detailsTable th:nth-child(2),
+.detailsTable td:nth-child(2) {
+    width: 20%;
+}
+
+.detailsTable th:nth-child(3),
+.detailsTable td:nth-child(3) {
+    width: 12%;
+}
+
+.detailsTable th:nth-child(4),
+.detailsTable td:nth-child(4) {
+    width: 12%;
+}
+
+.detailsTable th:nth-child(5),
+.detailsTable td:nth-child(5) {
+    width: 38%;
+}
+
+
+/* =========================================================
+   FOOD MENU
+========================================================= */
+
+.foodMenuCell {
+    text-align: left !important;
+
+    line-height: 1.35;
+
+    font-size: 10.5px !important;
+}
+
+
+/* =========================================================
+   TAXI / TRANSPORTATION SECTION
+========================================================= */
+
+#taxiVoucherSection {
+    width: 100%;
+}
+
+
+/*
+   IMPORTANT:
+   Taxi table has:
+   Vehicle Type = 20%
+   Package Details = 60%
+   Amount = 20%
+*/
+
+#taxiVoucherSection .detailsTable {
+    width: 100%;
+
+    table-layout: fixed;
+}
+
+
+/* Vehicle Type */
+
+#taxiVoucherSection .detailsTable th:nth-child(1),
+#taxiVoucherSection .detailsTable td:nth-child(1) {
+    width: 20%;
+}
+
+
+/* Package Details */
+
+#taxiVoucherSection .detailsTable th:nth-child(2),
+#taxiVoucherSection .detailsTable td:nth-child(2) {
+    width: 60%;
+}
+
+
+/* Amount */
+
+#taxiVoucherSection .detailsTable th:nth-child(3),
+#taxiVoucherSection .detailsTable td:nth-child(3) {
+    width: 20%;
+}
+
+
+/* Taxi package description */
+
+#taxiVoucherSection .detailsTable td:nth-child(2) {
+    text-align: center;
+
+    white-space: normal;
+
+    overflow-wrap: anywhere;
+
+    word-break: normal;
+
+    line-height: 1.35;
+}
+
+
+/* =========================================================
+   PAYMENT DETAILS
+========================================================= */
+
+.paymentDetails {
+    background: #f3faef;
+    border: 1px solid #8cc9b5;
+    border-radius: 0 0 12px 12px;
+    padding: 22px 20px;
+}
+
+.paymentDetails p {
+    display: grid;
+    grid-template-columns: 250px 25px 1fr;
+    align-items: center;
+    margin: 0;
+    padding: 7px 0;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.paymentDetails .label {
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.paymentDetails p > span:nth-child(2) {
+    text-align: center;
+}
+
+.paymentDetails p > span:last-child {
+    padding-left: 8px;
+}
+/* =========================================================
+   INSTRUCTIONS / TERMS
+========================================================= */
+
+.instructionPage {
+    margin-top: 8px;
+
+    page-break-inside: avoid;
+}
+
+
+.terms {
+    margin: 3px 0 10px 20px;
+
+    padding: 8px 12px 8px 25px;
+
+    background: #f4fbf6;
+
+    border: 1px solid #9bcdb9;
+
+    border-radius: 7px;
+
+    list-style-type: disc;
+}
+
+
+.terms li {
+    margin: 4px 0;
+
+    padding-left: 2px;
+
+    font-size: 11.5px;
+
+    line-height: 1.4;
+
+    color: #29332f;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+    margin-top: 15px;
+
+    padding: 13px 12px 12px 12px;
+
+    background: #075c49;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    border-radius: 10px 10px 0 0;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    position: relative;
+}
+
+
+/* Gold decorative line */
+
+.footer::before {
+    content: "";
+
+    display: block;
+
+    height: 4px;
+
+    width: 100%;
+
+    background: #f2b705;
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    border-radius: 10px 10px 0 0;
+}
+
+
+.footer b {
+    display: block;
+
+    margin-top: 3px;
+
+    font-size: 15px;
+
+    letter-spacing: 0.3px;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.buttonArea {
+    width: 100%;
+
+    text-align: center;
+
+    padding: 18px 0 25px 0;
+}
+
+
+.buttonArea button {
+    border: none;
+
+    padding: 10px 18px;
+
+    margin: 0 5px;
+
+    border-radius: 6px;
+
+    background: #087b5e;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.buttonArea button:hover {
+    background: #075c49;
+
+    transform: translateY(-1px);
+}
+
+
+.buttonArea button:last-child {
+    background: #6c757d;
+}
+
+
+.buttonArea button:last-child:hover {
+    background: #495057;
+}
+
+
+/* =========================================================
+   PRINT / PDF
+========================================================= */
+
+@media print {
+
+    @page {
+        size: A4 portrait;
+
+        margin: 0;
+    }
+
+    html,
+    body {
+        width: 210mm;
+
+        min-height: 297mm;
+
+        background: #ffffff;
+
+        margin: 0;
+
+        padding: 0;
+    }
+
+
+    .voucher {
+        width: 210mm;
+
+        min-height: 297mm;
+
+        margin: 0;
+
+        padding: 10mm 10mm 8mm 10mm;
+
+        border: none;
+
+        box-shadow: none;
+    }
+
+
+    .buttonArea {
+        display: none !important;
+    }
+
+
+    .detailsTable {
+        page-break-inside: avoid;
+    }
+
+
+    .guestDetails,
+    .paymentDetails,
+    .terms {
+        page-break-inside: avoid;
+    }
+
+
+    h3 {
+        page-break-after: avoid;
+    }
+
+
+    .footer {
+        page-break-inside: avoid;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE VIEW
+========================================================= */
+
+@media screen and (max-width: 800px) {
+
+    body {
+        background: #ffffff;
+    }
+
+    .voucher {
+        width: 100%;
+
+        min-height: auto;
+
+        margin: 0;
+
+        padding: 20px;
+
+        border: none;
+
+        box-shadow: none;
+    }
+
+
+    .topHeader {
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+        text-align: center;
+    }
+
+
+    .logo {
+        justify-content: center;
+
+        padding: 0;
+    }
+
+
+    .services {
+        border-left: none;
+        border-right: none;
+
+        border-top: 1px solid #087b5e;
+        border-bottom: 1px solid #087b5e;
+
+        padding: 10px;
+    }
+
+
+    .office {
+        text-align: center;
+
+        padding: 0;
+    }
+
+
+    .confirmBox {
+        width: 100%;
+
+        font-size: 17px;
+    }
+
+
+    .detailsTable {
+        font-size: 10px;
+    }
+
+
+    .detailsTable th,
+    .detailsTable td {
+        padding: 6px 3px;
+    }
+
+
+    .guestDetails .label {
+        width: 130px;
+    }
+
+
+    .paymentDetails .label {
+        width: 190px;
+    }
+}
+/* =========================================================
+   PAYMENT + INSTRUCTIONS TWO COLUMN SECTION
+========================================================= */
+
+.bottomVoucherSection {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 16px;
+
+    width: 100%;
+
+    margin-top: 8px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   PAYMENT COLUMN
+========================================================= */
+
+.paymentColumn {
+    width: 100%;
+}
+
+
+/* =========================================================
+   INSTRUCTION COLUMN
+========================================================= */
+
+.instructionColumn {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS IN BOTTOM AREA
+========================================================= */
+
+.bottomVoucherSection h3 {
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    margin: 0 0 5px 0;
+
+    padding: 6px 12px;
+
+    background: #087b5e;
+
+    color: #ffffff;
+
+    border-radius: 7px 7px 0 0;
+
+    font-size: 14px;
+
+    line-height: 1.3;
+
+    text-align: left;
+}
+
+
+/* =========================================================
+   PAYMENT DETAILS BOX
+========================================================= */
+
+.paymentDetails {
+    width: 100%;
+
+    min-height: 174px;
+
+    margin: 0;
+
+    padding: 10px 12px;
+
+    background: #f2faef;
+
+    border: 1px solid #9bcdb9;
+
+    border-radius: 0 0 7px 7px;
+
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   PAYMENT ROWS
+========================================================= */
+
+.paymentDetails p {
+    display: grid;
+
+    grid-template-columns: 155px 15px 1fr;
+
+    align-items: center;
+
+    margin: 7px 0;
+
+    padding: 0;
+
+    font-size: 12px;
+
+    line-height: 1.35;
+
+    color: #1f2937;
+}
+
+
+/* Payment labels */
+
+.paymentDetails .label {
+    width: auto;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    color: #18251f;
+}
+
+
+/* Colon */
+
+.paymentDetails .colon {
+    text-align: center;
+
+    font-weight: 600;
+}
+
+
+/* Amount */
+
+.paymentDetails p > span:last-child {
+    white-space: nowrap;
+
+    font-weight: 600;
+}
+
+
+/* Total amount */
+
+.paymentDetails p:nth-child(3) {
+    font-weight: 700;
+
+    border-top: 1px solid #c7d9d0;
+
+    padding-top: 7px;
+}
+
+
+/* Balance */
+
+.paymentDetails .balanceRow {
+    font-weight: 700;
+
+    color: #087b5e;
+
+    border-top: 1px solid #c7d9d0;
+
+    padding-top: 7px;
+}
+
+
+/* =========================================================
+   INSTRUCTION / TERMS BOXES
+========================================================= */
+
+.instructionBox,
+.termsBox {
+    width: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+    background: #ffffff;
+
+    border: 1px solid #9bcdb9;
+
+    border-radius: 7px;
+
+    overflow: hidden;
+}
+
+
+/* Headings inside boxes */
+
+.instructionBox h3,
+.termsBox h3 {
+    margin: 0;
+
+    border-radius: 0;
+
+    padding: 6px 10px;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   INSTRUCTION LIST
+========================================================= */
+
+.instructionBox .terms,
+.termsBox .terms {
+    margin: 0;
+
+    padding: 7px 10px 7px 27px;
+
+    background: #f5faf3;
+
+    border: none;
+
+    border-radius: 0;
+
+    list-style-type: disc;
+}
+
+
+.instructionBox .terms li,
+.termsBox .terms li {
+    margin: 2px 0;
+
+    padding-left: 1px;
+
+    font-size: 10.5px;
+
+    line-height: 1.35;
+
+    color: #202a26;
+}
+
+
+/* =========================================================
+   TAXI TABLE
+========================================================= */
+
+#taxiVoucherSection .detailsTable th:nth-child(1),
+#taxiVoucherSection .detailsTable td:nth-child(1) {
+    width: 20%;
+}
+
+
+#taxiVoucherSection .detailsTable th:nth-child(2),
+#taxiVoucherSection .detailsTable td:nth-child(2) {
+    width: 60%;
+}
+
+
+#taxiVoucherSection .detailsTable th:nth-child(3),
+#taxiVoucherSection .detailsTable td:nth-child(3) {
+    width: 20%;
+}
+
+
+/* =========================================================
+   PRINT
+========================================================= */
+
+@media print {
+
+    .bottomVoucherSection {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 12px;
+
+        page-break-inside: avoid;
+    }
+
+
+    .paymentColumn,
+    .instructionColumn,
+    .instructionBox,
+    .termsBox {
+        page-break-inside: avoid;
+    }
+
+
+    .buttonArea {
+        display: none !important;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media screen and (max-width: 700px) {
+
+    .bottomVoucherSection {
+        grid-template-columns: 1fr;
+    }
+
+
+    .paymentDetails p {
+        grid-template-columns: 150px 15px 1fr;
+    }
+
+}
+/* =====================================================
+   PAYMENT + INSTRUCTIONS TWO COLUMN SECTION
+   ===================================================== */
+
+.bottomVoucherSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 100%;
+    margin-top: 15px;
+    align-items: start;
+}
+
+
+/* =====================================================
+   LEFT COLUMN - PAYMENT DETAILS
+   ===================================================== */
+
+.paymentColumn {
+    width: 100%;
+}
+
+.paymentColumn > h3 {
+    margin: 0;
+    padding: 8px 12px;
+    background: #087f63;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 8px 8px 0 0;
+}
+
+
+/* Payment box */
+
+.paymentDetails {
+    width: 100%;
+    padding: 14px 18px;
+    background: #f3faef;
+    border: 1px solid #9bcdbd;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+}
+
+
+/* Payment rows */
+
+.paymentDetails p {
+    display: grid;
+    grid-template-columns: 1fr 15px 1fr;
+    align-items: center;
+
+    margin: 0;
+    padding: 7px 0;
+
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+
+/* Label */
+
+.paymentDetails .label {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* Colon */
+
+.paymentDetails .colon {
+    text-align: center;
+    font-weight: 600;
+}
+
+
+/* Amount/value */
+
+.paymentDetails p > span:last-child {
+    text-align: left;
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   RIGHT COLUMN - INSTRUCTIONS
+   ===================================================== */
+
+.instructionColumn {
+    width: 100%;
+}
+
+
+/* Instruction and Terms boxes */
+
+.instructionBox,
+.termsBox {
+    width: 100%;
+    margin: 0 0 12px 0;
+}
+
+
+/* Green headings */
+
+.instructionBox h3,
+.termsBox h3 {
+    margin: 0;
+    padding: 8px 12px;
+
+    background: #087f63;
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    border-radius: 8px 8px 0 0;
+}
+
+
+/* Lists */
+
+.instructionBox .terms,
+.termsBox .terms {
+    margin: 0;
+
+    padding: 10px 12px 10px 28px;
+
+    background: #f3faef;
+
+    border: 1px solid #9bcdbd;
+    border-top: none;
+
+    border-radius: 0 0 10px 10px;
+}
+
+
+/* List items */
+
+.instructionBox .terms li,
+.termsBox .terms li {
+    font-size: 11px;
+    line-height: 1.35;
+    margin-bottom: 4px;
+}
+
+
+/* Last item */
+
+.instructionBox .terms li:last-child,
+.termsBox .terms li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =====================================================
+   TOTAL AMOUNT
+   Hidden by default for houseboat-only bookings
+   ===================================================== */
+
+#totalAmountLine {
+    display: none;
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .bottomVoucherSection {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* =====================================================
+PAYMENT VALUE - SPACE AFTER COLON
+===================================================== */
+
+.paymentDetails p > span:last-child {
+padding-left: 8px !important;
+text-align: left;
+white-space: nowrap;
+}
+
+/* Keep colon centered */
+.paymentDetails .colon {
+text-align: center;
+padding: 0;
+}
+
+/* ================= SPECIAL NOTE ================= */
+
+.specialNoteBox {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #d6d6d6;
+    border-radius: 5px;
+    padding: 8px 12px;
+    margin: 12px 0;
+    background: #fff;
+    color: #333;
+    overflow-wrap: anywhere;
+}
+
+.specialNoteBox h3 {
+    margin: 0 0 5px;
+    font-size: 14px;
+    color: inherit;
+}
+
+.specialNoteBox p {
+    margin: 0;
+    white-space: pre-wrap;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Add spacing before Total Amount */
+#totalAmountLine {
+    margin-top: 10px;
+}
+
+/* =====================================
+   CANCELLATION POLICY - SECOND PDF PAGE
+===================================== */
+
+.cancellationPolicyPage {
+    width: 210mm;
+    min-height: 297mm;
+    box-sizing: border-box;
+    padding: 25mm 20mm;
+    margin: 0 auto;
+    background: #ffffff;
+    color: #333;
+    font-family: Arial, sans-serif;
+
+    page-break-before: always;
+    break-before: page;
+}
+
+.cancellationPolicyPage h2 {
+    text-align: center;
+    color: #155b38;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.cancellationPolicyPage h3 {
+    display: inline-block;
+    min-width: 0;
+    margin: 12px 0 6px;
+    padding: 8px 18px;
+    background: #087b5e;
+    color: #ffffff;
+    border-radius: 7px 18px 18px 7px;
+    font-size: 15px;
+}
+
+.cancellationPolicyPage p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
+/* REFUND SCHEDULE TABLE */
+
+.cancellationTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 15px;
+    font-size: 13px;
+    table-layout: fixed;
+}
+
+.cancellationTable th {
+    width: 50%;
+    background: #087b5e;
+    color: #ffffff;
+    text-align: left;
+    padding: 11px;
+    border: 1px solid #087b5e;
+}
+
+.cancellationTable td {
+    width: 50%;
+    padding: 10px 11px;
+    border: 1px solid #9bcdb9;
+    text-align: left;
+    background: #f4fbf6;
+    color: #202625;
+}
+
+.cancellationTable tbody tr:nth-child(even) td {
+    background: #ffffff;
+}
+
+.policySectionTitle {
+    display: inline-block;
+    min-width: 190px;
+    margin: 12px 0 6px;
+    padding: 8px 18px;
+    background: #087b5e;
+    color: #ffffff;
+    border-radius: 7px 18px 18px 7px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.policyContact p {
+    margin: 3px 0;
+}
+
+.policyFooter {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+@media print {
+    .cancellationPolicyPage {
+        page-break-before: auto;
+        break-before: auto;
+    }
+
+    .cancellationTable {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+}
+.cancellationPolicyPage h2 {
+    text-align: center;
+    color: #155b38;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.cancellationPolicyPage > h3:not(.policySectionTitle) {
+    display: block;
+    text-align: center;
+    margin: 0 auto 15px auto;
+    background: none;
+    color: #087b5e;
+    padding: 0;
+    border-radius: 0;
+    font-size: 16px;
+}
+
+/* CANCELLATION POLICY HEADINGS - TEXT ONLY */
+
+.cancellationPolicyPage > h2 {
+    text-align: center;
+    color: #087b5e;
+    font-size: 21px;
+    margin-bottom: 8px;
+    background: none;
+}
+
+.cancellationPolicyPage > h3 {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    text-align: center;
+    color: #087b5e;
+    background: none;
+    padding: 0;
+    margin: 12px 0 8px;
+    border-radius: 0;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* Refund Schedule - text only */
+
+.policySectionTitle {
+    display: block;
+    color: #087b5e;
+    background: none;
+    padding: 0;
+    margin: 12px 0 8px;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 0;
+}
+/* CONTACT DETAILS TABLE */
+
+.contactTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.contactTable td {
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #333;
+}
+
+.contactTable td:first-child {
+    width: 25%;
+    color: #087b5e;
+    font-weight: 700;
+}
+
+.contactTable td:last-child {
+    width: 75%;
+}
+
+.policyFooter {
+    text-align: center;
+    color: #087b5e;
+    font-weight: 700;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+/* =========================================================
+   FINAL PDF LAYOUT - ARONEE GUEST VOUCHER
+========================================================= */
+
+.pdfDocument {
+    width: 210mm;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+/* GUEST VOUCHER - PAGE 1 */
+
+.pdfDocument .voucher {
+    width: 210mm;
+    min-height: 0;
+    height: auto;
+    margin: 0;
+    padding: 8mm 10mm;
+    box-sizing: border-box;
+    border: none;
+    box-shadow: none;
+    position: relative;
+    page-break-after: always;
+    break-after: page;
+}
+
+/* Allow voucher sections to use the available space */
+
+.pdfDocument .bottomVoucherSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    width: 100%;
+    margin-top: 8px;
+    page-break-inside: auto;
+    break-inside: auto;
+}
+
+.pdfDocument .paymentColumn,
+.pdfDocument .instructionColumn,
+.pdfDocument .instructionBox,
+.pdfDocument .termsBox,
+.pdfDocument .paymentDetails {
+    page-break-inside: auto;
+    break-inside: auto;
+}
+
+/* Compact spacing to help voucher fit on one A4 page */
+
+.pdfDocument h3 {
+    margin-top: 5px;
+    margin-bottom: 4px;
+    font-size: 11px;
+}
+
+.pdfDocument .guestDetails p,
+.pdfDocument .paymentDetails p {
+    margin: 3px 0;
+    font-size: 9px;
+}
+
+.pdfDocument .terms {
+    font-size: 8px;
+    line-height: 1.25;
+    padding-left: 15px;
+}
+
+.pdfDocument .detailsTable {
+    font-size: 8px;
+}
+
+.pdfDocument .detailsTable th,
+.pdfDocument .detailsTable td {
+    padding: 4px;
+}
+
+/* CANCELLATION POLICY - PAGE 2 */
+
+.pdfDocument .cancellationPolicyPage {
+    width: 210mm;
+    min-height: 0;
+    height: auto;
+    margin: 0;
+    padding: 15mm 18mm 10mm;
+    box-sizing: border-box;
+    background: #ffffff;
+    display: block;
+    page-break-before: auto;
+    break-before: auto;
+}
+
+/* Keep tables together */
+
+.pdfDocument .cancellationTable,
+.pdfDocument .contactTable {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+/* Keep green footer at bottom of policy page */
+
+.pdfDocument .cancellationPolicyPage .footer {
+    margin-top: auto;
+    flex-shrink: 0;
+    width: 100%;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+/* Hide buttons */
+
+.pdfDocument .buttonArea {
+    display: none !important;
+}
+
+/* Smaller Refund Policy Table Only */
+
+.cancellationPolicyPage .cancellationTable {
+    width: 85%;
+    margin: 10px auto;
+    font-size: 11px;
+    border-collapse: collapse;
+}
+
+.cancellationPolicyPage .cancellationTable th,
+.cancellationPolicyPage .cancellationTable td {
+    padding: 6px 8px;
+}
+
+/* Smaller Contact & Booking Enquiries Table */
+
+.pdfDocument .cancellationPolicyPage .contactTable {
+    width: 75%;
+    margin: 8px auto;
+    font-size: 10px;
+    border-collapse: collapse;
+}
+
+.pdfDocument .cancellationPolicyPage .contactTable th,
+.pdfDocument .cancellationPolicyPage .contactTable td {
+    padding: 4px 7px;
+}
+
+/* Further Reduce Contact & Booking Enquiries Table */
+
+.pdfDocument .cancellationPolicyPage .contactTable {
+    width: 65%;
+    margin: 6px auto;
+    font-size: 9px;
+}
+
+.pdfDocument .cancellationPolicyPage .contactTable th,
+.pdfDocument .cancellationPolicyPage .contactTable td {
+    padding: 3px 5px;
+}
+
+/* CANCELLATION POLICY CLAUSE ALIGNMENT */
+
+.pdfDocument .policyClause {
+    width: 100%;
+    margin: 8px 0;
+    text-align: left;
+    line-height: 1.4;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+.pdfDocument .policyClause h3 {
+    font-size: 10px;
+    font-weight: bold;
+    margin: 7px 0 4px;
+    text-align: left;
+}
+
+.pdfDocument .policyClause p {
+    font-size: 9px;
+    line-height: 1.4;
+    margin: 3px 0 5px;
+    text-align: justify;
+}
+
+.pdfDocument .policyClause ul {
+    margin: 3px 0 5px 20px;
+    padding-left: 10px;
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+.pdfDocument .policyClause li {
+    margin-bottom: 2px;
+}
+
+/* Better spacing at the end of Page 2 and start of Page 3 */
+
+.pdfDocument .policyClause {
+    margin-top: 14px;
+    margin-bottom: 14px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+.pdfDocument .policyClause h3 {
+    margin-top: 8px;
+    margin-bottom: 6px;
+}
+
+/* FORCE SECTION 5 TO START ON PAGE 3 */
+
+.pdfDocument .page3Start {
+    page-break-before: always !important;
+    break-before: page !important;
+    padding-top: 12mm;
+    margin-top: 0;
+    display: block;
+}
+
+/* Keep all cancellation policy text the same size */
+
+.pdfDocument .policyClause p,
+.pdfDocument .policyClause ul,
+.pdfDocument .policyClause li {
+    font-size: 11px !important;
+    line-height: 1.5;
+}
+
+.pdfDocument .policyClause h3 {
+    font-size: 11px !important;
+    line-height: 1.4;
+}
 /* =========================================
    FINAL PDF - THREE PAGE LAYOUT
 ========================================= */
@@ -1814,6 +3594,38 @@ padding: 0;
 
 .pdfDocument .policyPageThree .footer {
     margin-top: auto;
+    flex-shrink: 0;
+    width: 100%;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}/* =========================================
+   FINAL PDF - CONTINUOUS VOUCHER AND POLICY
+========================================= */
+
+/* Voucher must flow naturally onto the next page */
+.pdfDocument .voucher {
+    min-height: 0 !important;
+    height: auto !important;
+    page-break-after: auto !important;
+    break-after: auto !important;
+}
+
+/* Cancellation policy starts immediately after voucher */
+.pdfDocument .cancellationPolicyPage {
+    width: 210mm;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0;
+    padding: 15mm 18mm 10mm;
+    box-sizing: border-box;
+    display: block;
+    page-break-before: auto !important;
+    break-before: auto !important;
+}
+
+/* Keep the green footer after the policy content */
+.pdfDocument .cancellationPolicyPage .footer {
+    margin-top: 15px !important;
     flex-shrink: 0;
     width: 100%;
     page-break-inside: avoid;
