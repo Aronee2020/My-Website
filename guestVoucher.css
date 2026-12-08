@@ -3632,8 +3632,8 @@ padding: 0;
 
 /* Start cancellation policy after the voucher */
 .pdfDocument .policyPageTwo {
-    page-break-before: always !important;
-    break-before: page !important;
+    page-break-before: auto !important;
+    break-before: auto !important;
     padding: 15mm 18mm 10mm !important;
     box-sizing: border-box;
 }
