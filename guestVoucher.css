@@ -3528,10 +3528,10 @@ padding: 0;
 /* FORCE SECTION 5 TO START ON PAGE 3 */
 
 .pdfDocument .page3Start {
-    page-break-before: always !important;
-    break-before: page !important;
-    padding-top: 12mm;
-    margin-top: 0;
+    page-break-before: auto !important;
+    break-before: auto !important;
+    padding-top: 0 !important;
+    margin-top: 5px !important;
     display: block;
 }
 
@@ -3627,7 +3627,8 @@ padding: 0;
 
 /* Small space between policy sections */
 .pdfDocument .policyClause {
-    margin-bottom: 5mm !important;
+    margin-top: 5px !important;
+    margin-bottom: 5px !important;
     padding-left: 0 !important;
     padding-right: 0 !important;
 }
