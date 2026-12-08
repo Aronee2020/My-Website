@@ -3673,3 +3673,33 @@ padding: 0;
     page-break-before: always !important;
     break-before: page !important;
 }
+/* =========================================
+   PDF FIX - FIT TERMS & CONDITIONS
+========================================= */
+
+.pdfDocument .bottomVoucherSection {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    align-items: start !important;
+}
+
+.pdfDocument .instructionColumn {
+    display: contents !important;
+}
+
+.pdfDocument .paymentColumn {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+}
+
+.pdfDocument .instructionBox {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+}
+
+.pdfDocument .termsBox {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
