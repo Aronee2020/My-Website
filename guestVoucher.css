@@ -3645,3 +3645,31 @@ padding: 0;
     padding: 15mm 18mm 10mm !important;
     box-sizing: border-box;
 }
+/* ==========================================
+   FIX - VOUCHER BLANK PAGE
+========================================== */
+
+/* Allow Instructions and Terms to flow naturally */
+.pdfDocument .instructionPage {
+    page-break-inside: auto !important;
+    break-inside: auto !important;
+}
+
+.pdfDocument .instructionColumn,
+.pdfDocument .instructionBox,
+.pdfDocument .termsBox {
+    page-break-inside: auto !important;
+    break-inside: auto !important;
+}
+
+/* Do not force an extra page after the voucher */
+.pdfDocument .voucher {
+    page-break-after: auto !important;
+    break-after: auto !important;
+}
+
+/* Start cancellation policy on a fresh page */
+.pdfDocument .policyPageTwo {
+    page-break-before: always !important;
+    break-before: page !important;
+}
