@@ -3619,12 +3619,17 @@ padding: 0;
 .pdfDocument .policyClause h3 {
     font-size: 12px !important;
 }
-/* Space at the beginning of each new printed page */
-@media print {
-    .pdfDocument .cancellationPolicyPage {
-        padding-top: 15mm;
-        box-sizing: border-box;
-    }
+/* Cancellation policy page spacing in PDF */
+.pdfDocument .cancellationPolicyPage {
+    padding: 15mm 18mm 10mm !important;
+    box-sizing: border-box;
+}
+
+/* Small space between policy sections */
+.pdfDocument .policyClause {
+    margin-bottom: 5mm !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
 }
 /* ==========================================
    FINAL FIX - CANCELLATION POLICY PAGE BREAKS
@@ -3644,8 +3649,7 @@ padding: 0;
     break-before: auto !important;
     padding: 15mm 18mm 10mm !important;
     box-sizing: border-box;
-   margin-top: 5mm !important;
-}
+   }
 /* ==========================================
    FIX - VOUCHER BLANK PAGE
 ========================================== */
