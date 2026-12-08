@@ -3644,6 +3644,7 @@ padding: 0;
     break-before: auto !important;
     padding: 15mm 18mm 10mm !important;
     box-sizing: border-box;
+   margin-top: 5mm !important;
 }
 /* ==========================================
    FIX - VOUCHER BLANK PAGE
