@@ -896,6 +896,35 @@ document.getElementById("totalPax").value = "";
 document.getElementById("balanceAmount").value = "";
 document.getElementById("guestName").focus();
 }
+
+function loadPaymentMode(selectId, savedValue) {
+    const select = document.getElementById(selectId);
+
+    if (!select) return;
+
+    const value = String(savedValue || "").trim();
+
+    select.value = "";
+
+    if (!value) return;
+
+    // Match either the option value or its displayed text.
+    const matchingOption = Array.from(select.options).find(option =>
+        option.value === value ||
+        option.textContent.trim() === value
+    );
+
+    if (matchingOption) {
+        select.value = matchingOption.value;
+    } else {
+        // Preserve older saved values that do not match
+        // the new dropdown options.
+        const oldOption = new Option(value, value);
+        select.add(oldOption);
+        select.value = value;
+    }
+}
+
 // =====================================
 // SELECT ROW
 // =====================================
@@ -1013,7 +1042,7 @@ document.getElementById("specialInstruction").value =
     document.getElementById("taxAmount").value = booking.taxAmount || "0";
     document.getElementById("advanceReceived").value = booking.advanceReceived || "";
     document.getElementById("balanceAmount").value = booking.balanceAmount || "";
-    document.getElementById("advanceMode").value = booking.advanceMode || "";
+loadPaymentMode("advanceMode", booking.advanceMode);
     document.getElementById("transactionRef").value = booking.transactionRef || "";
     document.getElementById("bookingStatus").value = booking.bookingStatus || "";
     document.getElementById("cancelDate").value =
