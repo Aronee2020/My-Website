@@ -1471,13 +1471,11 @@ Thank you for choosing ${brandName}.`;
     );
 }
 
-// =====================================
-// SEARCH, FILTER AND PAGINATION
-// =====================================
 
 function getFilteredBookingRows() {
     const keyword = document.getElementById("searchText")
         .value.trim().toLowerCase();
+
     const status = document.getElementById("searchStatus").value;
 
     const boat = document.getElementById("searchBoat")
@@ -1499,24 +1497,30 @@ function getFilteredBookingRows() {
 
         if (!booking) return false;
 
+        // Include houseboat name in keyword search
         const searchableText = [
             booking.bookingId,
             booking.customerId,
             booking.guestName,
-            booking.mobile
+            booking.mobile,
+            booking.houseboatName
         ].join(" ").toLowerCase();
 
         const cruiseDate = booking.cruiseDate || "";
 
-        const houseboat = (booking.houseboatName || "")
-            .trim().toLowerCase();
+        // Split combined houseboat names
+        const houseboatNames = (booking.houseboatName || "")
+            .toLowerCase()
+            .split(/[+,]/)
+            .map(name => name.trim())
+            .filter(Boolean);
 
         const bookingStatus = booking.bookingStatus || "";
 
         return (
             (!keyword || searchableText.includes(keyword)) &&
-                (!status || bookingStatus === status) &&
-            (!boat || houseboat === boat) &&
+            (!status || bookingStatus === status) &&
+            (!boat || houseboatNames.includes(boat)) &&
             (!fromDate || cruiseDate >= fromDate) &&
             (!toDate || cruiseDate <= toDate)
         );
