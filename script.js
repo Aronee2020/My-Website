@@ -1108,6 +1108,20 @@ document.getElementById("accommodationCheckOut").value =
 
 document.getElementById("accommodationNights").value =
     booking.accommodationNights || "";
+    document.getElementById("accommodationRooms").value =
+    booking.accommodationRooms || "";
+
+document.getElementById("accommodationAdults").value =
+    booking.accommodationAdults || "";
+
+document.getElementById("accommodationChildren").value =
+    booking.accommodationChildren || "";
+
+document.getElementById("accommodationRoomType").value =
+    booking.accommodationRoomType || "";
+
+document.getElementById("accommodationMealPlan").value =
+    booking.accommodationMealPlan || "";
 
 document.getElementById("accommodationAmount").value =
     booking.accommodationAmount || "";
