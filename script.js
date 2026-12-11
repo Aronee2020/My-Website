@@ -1091,8 +1091,7 @@ calculateTaxiBalance();
 document.getElementById("accommodationRequired").value =
     booking.accommodationRequired || "No";
 
-document.getElementById("accommodationType").value =
-    booking.accommodationType || "";
+
 
 document.getElementById("accommodationProperty").value =
     booking.accommodationProperty || "";
@@ -1122,6 +1121,11 @@ document.getElementById("accommodationMealPlan").value =
 
 document.getElementById("accommodationAmount").value =
     booking.accommodationAmount || "";
+    document.getElementById("accommodationTax").value =
+    booking.accommodationTax || "0";
+
+document.getElementById("accommodationTotalTariff").value =
+    booking.accommodationTotalTariff || "";
 
 document.getElementById("accommodationAdvance").value =
     booking.accommodationAdvance || "";
