@@ -649,14 +649,16 @@ readonly>
      ACCOMMODATION SECTION
 ========================================== -->
 
+
+<!-- ==========================================
+     ACCOMMODATION SECTION
+========================================== -->
+
 <div id="accommodationSection" style="display:none;">
 
     <div class="section-title">
         Accommodation Details
     </div>
-
-    <!-- Keep for existing JavaScript compatibility -->
-    <input type="hidden" id="accommodationType" value="">
 
     <!-- PROPERTY AND ROOM CATEGORY -->
     <div class="row">
@@ -679,7 +681,7 @@ readonly>
 
     </div>
 
-    <!-- CHECK-IN, CHECK-OUT, DURATION AND MEAL PLAN -->
+    <!-- STAY DETAILS -->
     <div class="row mt-3">
 
         <div class="col-md-3">
@@ -716,7 +718,7 @@ readonly>
 
     </div>
 
-    <!-- ROOMS AND GUESTS -->
+    <!-- ROOM AND GUEST DETAILS -->
     <div class="row mt-3">
 
         <div class="col-md-4">
@@ -745,8 +747,12 @@ readonly>
 
     </div>
 
-    <!-- ACCOMMODATION TARIFF AND TAX -->
-    <div class="row mt-3">
+    <!-- ACCOMMODATION TARIFF -->
+    <div class="section-title mt-3">
+        Accommodation Tariff & Payment
+    </div>
+
+    <div class="row">
 
         <div class="col-md-4">
             <label>Accommodation Tariff (₹)</label>
@@ -779,7 +785,6 @@ readonly>
 
     </div>
 
-    <!-- ADVANCE AND BALANCE -->
     <div class="row mt-3">
 
         <div class="col-md-4">
@@ -807,13 +812,14 @@ readonly>
 
                 <option value="">Select Payment Mode</option>
                 <option value="Cash">Cash</option>
-                <option value="UPI">UPI (Federal Bank)</option>
-                <option value="UPI">UPI (HDFC Bank)</option>
-                <option value="UPI">UPI (Devadas)</option>
-                <option value="UPI">UPI (Sruthi)</option>
-                <option value="Bank Transfer">Bank Transfer (HDFC)</option>
-                <option value="Other">Bank Transfer (Federal)</option>
+                <option value="UPI (Federal Bank)">UPI (Federal Bank)</option>
+                <option value="UPI (HDFC Bank)">UPI (HDFC Bank)</option>
+                <option value="UPI (Devadas)">UPI (Devadas)</option>
+                <option value="UPI (Sruthi)">UPI (Sruthi)</option>
+                <option value="Bank Transfer (HDFC)">Bank Transfer (HDFC)</option>
+                <option value="Bank Transfer (Federal)">Bank Transfer (Federal)</option>
                 <option value="Card">Card</option>
+                <option value="Other">Other</option>
 
             </select>
         </div>
@@ -827,7 +833,7 @@ readonly>
             <label>Accommodation Itinerary</label>
             <textarea id="accommodationItinerary"
                       class="form-control"
-                      rows="5"
+                      rows="4"
                       placeholder="Enter accommodation itinerary..."></textarea>
         </div>
 
