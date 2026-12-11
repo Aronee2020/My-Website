@@ -93,17 +93,28 @@ window.calculateAccommodationNights = function () {
     document.getElementById("accommodationNights").value =
         difference > 0 ? difference : 0;
 };
+
 window.calculateAccommodationBalance = function () {
+
     const amount =
-        parseFloat(document.getElementById("accommodationAmount").value) || 0;
+        Number(document.getElementById("accommodationAmount").value) || 0;
+
+    const tax =
+        Number(document.getElementById("accommodationTax").value) || 0;
+
     const advance =
-        parseFloat(document.getElementById("accommodationAdvance").value) || 0;
-    const balance = amount - advance;
+        Number(document.getElementById("accommodationAdvance").value) || 0;
+
+    const totalTariff = amount + tax;
+
+    document.getElementById("accommodationTotalTariff").value =
+        totalTariff.toFixed(2);
+
+    const balance = Math.max(totalTariff - advance, 0);
+
     document.getElementById("accommodationBalance").value =
-        balance >= 0 ? balance.toFixed(2) : "0.00";
+        balance.toFixed(2);
 };
-
-
 async function loadBookings() {
     const tbody = document.querySelector("#bookingTable tbody");
 
@@ -433,6 +444,7 @@ function calculateTotalPax(){
 // ------------------------
 // PAYMENT CALCULATION
 // ------------------------
+
 function calculateBalance() {
 
     const packageAmount =
@@ -441,18 +453,11 @@ function calculateBalance() {
     const taxAmount =
         Number(document.getElementById("taxAmount").value) || 0;
 
-    const packageTotal = packageAmount + taxAmount;
-
-document.getElementById("packageTotalAmount").value =
-    packageTotal.toFixed(2);
     const houseboatAdvance =
         Number(document.getElementById("advanceReceived").value) || 0;
 
     const taxiRequired =
         document.getElementById("taxiRequired").value === "Yes";
-
-    const accommodationRequired =
-        document.getElementById("accommodationRequired").value === "Yes";
 
     const taxiAmount = taxiRequired
         ? Number(document.getElementById("taxiAmount").value) || 0
@@ -462,35 +467,25 @@ document.getElementById("packageTotalAmount").value =
         ? Number(document.getElementById("taxiAdvance").value) || 0
         : 0;
 
-    const accommodationAmount = accommodationRequired
-        ? Number(document.getElementById("accommodationAmount").value) || 0
-        : 0;
-
-    const accommodationAdvance = accommodationRequired
-        ? Number(document.getElementById("accommodationAdvance").value) || 0
-        : 0;
-
-    // Houseboat balance including tax
+    // Houseboat balance
     const houseboatBalance = Math.max(
-        packageAmount + taxAmount - houseboatAdvance, 0
+        packageAmount + taxAmount - houseboatAdvance,
+        0
     );
 
     document.getElementById("balanceAmount").value =
         houseboatBalance.toFixed(2);
 
-    // Total amount including tax and additional services
+    // Main booking total: Houseboat + Tax + Taxi ONLY
     const totalAmount =
-        packageAmount + taxAmount + taxiAmount + accommodationAmount;
+        packageAmount + taxAmount + taxiAmount;
 
     document.getElementById("totalAmount").value =
         totalAmount.toFixed(2);
 
-    // Total balance
+    // Main booking balance: Houseboat + Taxi ONLY
     const totalBalance = Math.max(
-        totalAmount -
-        houseboatAdvance -
-        taxiAdvance -
-        accommodationAdvance,
+        totalAmount - houseboatAdvance - taxiAdvance,
         0
     );
 
