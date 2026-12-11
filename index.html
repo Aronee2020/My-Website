@@ -644,170 +644,208 @@ readonly>
      ACCOMMODATION SECTION
 ========================================== -->
 
+
+<!-- ==========================================
+     ACCOMMODATION SECTION
+========================================== -->
+
 <div id="accommodationSection" style="display:none;">
 
     <div class="section-title">
-        🏨 Accommodation Details
+        Accommodation Details
     </div>
 
+    <!-- Keep for existing JavaScript compatibility -->
+    <input type="hidden" id="accommodationType" value="">
+
+    <!-- PROPERTY AND ROOM CATEGORY -->
     <div class="row">
 
         <div class="col-md-6">
-            <label>Accommodation Type</label>
-            <select id="accommodationType">
-                <option value="">Select Type</option>
-                <option value="Hotel">Hotel</option>
-                <option value="Resort">Resort</option>
-                <option value="Homestay">Homestay</option>
-                <option value="Villa">Villa</option>
-                <option value="Other">Other</option>
-            </select>
+            <label>Property</label>
+            <input type="text"
+                   id="accommodationProperty"
+                   class="form-control"
+                   placeholder="Enter property name">
         </div>
 
         <div class="col-md-6">
-            <label>Property Name</label>
-            <input type="text" id="accommodationProperty">
+            <label>Room Category</label>
+            <input type="text"
+                   id="accommodationRoomType"
+                   class="form-control"
+                   placeholder="Enter room category">
         </div>
 
     </div>
 
-    <div class="row">
+    <!-- CHECK-IN, CHECK-OUT, DURATION AND MEAL PLAN -->
+    <div class="row mt-3">
 
-        <div class="col-md-4">
-            <label>Check-in Date</label>
-            <input type="date" id="accommodationCheckIn"
-                   onchange="calculateAccommodationNights()">
+        <div class="col-md-3">
+            <label>Check-in Date & Time</label>
+            <input type="text"
+                   id="accommodationCheckIn"
+                   class="form-control"
+                   placeholder="Example: 12 Dec 2026, 2:00 PM">
         </div>
 
-        <div class="col-md-4">
-            <label>Check-out Date</label>
-            <input type="date" id="accommodationCheckOut"
-                   onchange="calculateAccommodationNights()">
+        <div class="col-md-3">
+            <label>Check-out Date & Time</label>
+            <input type="text"
+                   id="accommodationCheckOut"
+                   class="form-control"
+                   placeholder="Example: 13 Dec 2026, 11:00 AM">
         </div>
 
-        <div class="col-md-4">
-            <label>No. of Nights</label>
-            <input type="number" id="accommodationNights" readonly>
+        <div class="col-md-3">
+            <label>Duration</label>
+            <input type="text"
+                   id="accommodationNights"
+                   class="form-control"
+                   placeholder="Example: 1 Night / 2 Days">
+        </div>
+
+        <div class="col-md-3">
+            <label>Meal Plan</label>
+            <input type="text"
+                   id="accommodationMealPlan"
+                   class="form-control"
+                   placeholder="Example: CP - Breakfast">
         </div>
 
     </div>
 
-    <div class="row">
+    <!-- ROOMS AND GUESTS -->
+    <div class="row mt-3">
 
         <div class="col-md-4">
             <label>No. of Rooms</label>
-            <input type="number" id="accommodationRooms" min="1">
+            <input type="number"
+                   id="accommodationRooms"
+                   class="form-control"
+                   min="1">
         </div>
 
         <div class="col-md-4">
             <label>Adults</label>
-            <input type="number" id="accommodationAdults" min="0">
+            <input type="number"
+                   id="accommodationAdults"
+                   class="form-control"
+                   min="0">
         </div>
 
         <div class="col-md-4">
             <label>Children</label>
-            <input type="number" id="accommodationChildren" min="0">
+            <input type="number"
+                   id="accommodationChildren"
+                   class="form-control"
+                   min="0">
         </div>
 
     </div>
 
-    <div class="row">
+    <!-- ACCOMMODATION TARIFF AND TAX -->
+    <div class="row mt-3">
 
-        <div class="col-md-6">
-            <label>Room Type</label>
-            <select id="accommodationRoomType">
-                <option value="">Select Room Type</option>
-                <option value="Standard">Cottage</option>
-                <option value="Standard">Standard</option>
-                <option value="Deluxe">Deluxe</option>
-                <option value="Premium">Premium</option>
-                <option value="Suite">Suite</option>
-                <option value="Other">Other</option>
-            </select>
+        <div class="col-md-4">
+            <label>Accommodation Tariff (₹)</label>
+            <input type="number"
+                   id="accommodationAmount"
+                   class="form-control"
+                   min="0"
+                   step="0.01"
+                   oninput="calculateAccommodationBalance(); calculateBalance()">
         </div>
 
-        <div class="col-md-6">
-            <label>Meal Plan</label>
-            <select id="accommodationMealPlan">
-                <option value="">Select Meal Plan</option>
-                <option value="EP">EP - Room Only</option>
-                <option value="CP">CP - Breakfast</option>
-                <option value="BB">BB - Bed & Breakfast</option>
-                <option value="HB">HB - Half Board</option>
-                <option value="MAP">MAP - Modified American Plan</option>
-                <option value="AP">AP - American Plan</option>
-            </select>
+        <div class="col-md-4">
+            <label>Tax (₹)</label>
+            <input type="number"
+                   id="accommodationTax"
+                   class="form-control"
+                   min="0"
+                   step="0.01"
+                   value="0"
+                   oninput="calculateAccommodationBalance(); calculateBalance()">
         </div>
 
-    </div>
-
-    <div class="row">
-
-        <div class="col-md-6">
-            <label>Accommodation Amount</label>
-<input type="number"
-       id="accommodationAmount"
-       min="0"
-       step="0.01"
-       oninput="calculateAccommodationBalance(); calculateBalance()">
-        </div>
-
-        <div class="col-md-6">
-            <label>Accommodation Advance</label>
-<input type="number"
-       id="accommodationAdvance"
-       min="0"
-       step="0.01"
-       oninput="calculateAccommodationBalance(); calculateBalance()">
+        <div class="col-md-4">
+            <label>Total Tariff (₹)</label>
+            <input type="number"
+                   id="accommodationTotalTariff"
+                   class="form-control"
+                   readonly>
         </div>
 
     </div>
 
-    <div class="row">
+    <!-- ADVANCE AND BALANCE -->
+    <div class="row mt-3">
 
-        <div class="col-md-6">
-            <label>Accommodation Balance</label>
-            <input type="number" id="accommodationBalance" readonly>
+        <div class="col-md-4">
+            <label>Advance Received (₹)</label>
+            <input type="number"
+                   id="accommodationAdvance"
+                   class="form-control"
+                   min="0"
+                   step="0.01"
+                   oninput="calculateAccommodationBalance(); calculateBalance()">
         </div>
 
-        <div class="col-md-6">
+        <div class="col-md-4">
+            <label>Balance Amount (₹)</label>
+            <input type="number"
+                   id="accommodationBalance"
+                   class="form-control"
+                   readonly>
+        </div>
+
+        <div class="col-md-4">
             <label>Payment Mode</label>
-            <select id="accommodationPaymentMode">
+            <select id="accommodationPaymentMode"
+                    class="form-select">
+
                 <option value="">Select Payment Mode</option>
-<option value="">Select Payment Mode</option>
                 <option value="Cash">Cash</option>
-                <option value="UPI">UPI(Federal Bank)</option>
-                 <option value="UPI">UPI(HDFC Bank)</option>
-                 <option value="UPI">UPI(Devadas)</option>
-                 <option value="UPI">UPI(Sruthi)</option>
-                <option value="Bank Transfer">Bank Transfer(HDFC)</option>
-                <option value="Other">Bank Transfer(Federal)</option>
+                <option value="UPI">UPI (Federal Bank)</option>
+                <option value="UPI">UPI (HDFC Bank)</option>
+                <option value="UPI">UPI (Devadas)</option>
+                <option value="UPI">UPI (Sruthi)</option>
+                <option value="Bank Transfer">Bank Transfer (HDFC)</option>
+                <option value="Other">Bank Transfer (Federal)</option>
                 <option value="Card">Card</option>
+
             </select>
         </div>
 
     </div>
 
-    <div class="row">
+    <!-- ITINERARY -->
+    <div class="row mt-3">
 
         <div class="col-md-12">
             <label>Accommodation Itinerary</label>
             <textarea id="accommodationItinerary"
+                      class="form-control"
                       rows="5"
                       placeholder="Enter accommodation itinerary..."></textarea>
         </div>
 
     </div>
 
-    <div class="row">
+    <!-- STATUS -->
+    <div class="row mt-3">
 
         <div class="col-md-12">
             <label>Accommodation Status</label>
-            <select id="accommodationStatus">
+            <select id="accommodationStatus"
+                    class="form-select">
+
                 <option value="Pending">Pending</option>
                 <option value="Confirmed">Confirmed</option>
                 <option value="Completed">Completed</option>
                 <option value="Cancelled">Cancelled</option>
+
             </select>
         </div>
 
