@@ -1902,13 +1902,14 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // Recalculate totals when other amounts change
-    [
-        "advanceReceived",
-        "taxiAmount",
-        "taxiAdvance",
-        "accommodationAmount",
-        "accommodationAdvance"
-    ].forEach(function (id) {
+   [
+    "advanceReceived",
+    "taxiAmount",
+    "taxiAdvance",
+    "accommodationAmount",
+    "accommodationTax",
+    "accommodationAdvance"
+].forEach(function (id) {
 
         const field = document.getElementById(id);
 
