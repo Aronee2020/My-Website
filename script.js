@@ -1368,6 +1368,42 @@ function openAdvanceReceipt() {
     );
 }
 // ==========================================
+// OPEN ACCOMMODATION GUEST VOUCHER
+// ==========================================
+function openAccommodationVoucher(){
+
+    if(selectedRow == null){
+        alert("Please select a booking.");
+        return;
+    }
+
+    let firebaseId = selectedRow.dataset.firebaseId;
+
+    let booking = currentBookings.find(
+        b => b.firebaseId === firebaseId
+    );
+
+    if(!booking){
+        alert("Booking not found.");
+        return;
+    }
+
+    if(booking.accommodationRequired !== "Yes"){
+        alert("No accommodation is included in this booking.");
+        return;
+    }
+
+    localStorage.setItem(
+        "selectedBooking",
+        JSON.stringify(booking)
+    );
+
+    window.open(
+        "accommodationVoucher.html",
+        "_blank"
+    );
+}
+// ==========================================
 // SEND BOOKING CONFIRMATION VIA WHATSAPP
 // ==========================================
 function sendBookingWhatsApp() {
@@ -1824,6 +1860,7 @@ window.openAdvanceReceipt = openAdvanceReceipt;
 window.deleteBooking = deleteBooking;
 window.exportToExcel = exportToExcel;
 window.openGuestVoucher = openGuestVoucher;
+window.openAccommodationVoucher = openAccommodationVoucher;
 window.searchBookings = searchBookings;
 window.changePageSize = changePageSize;
 window.sendBookingWhatsApp = sendBookingWhatsApp;
