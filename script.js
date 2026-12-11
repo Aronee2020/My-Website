@@ -820,7 +820,6 @@ taxiRemarks: document.getElementById("taxiRemarks").value,
 // ACCOMMODATION DETAILS
 // ======================================
 accommodationRequired: document.getElementById("accommodationRequired").value,
-accommodationType: document.getElementById("accommodationType").value,
 accommodationProperty: document.getElementById("accommodationProperty").value,
 accommodationCheckIn: document.getElementById("accommodationCheckIn").value,
 accommodationCheckOut: document.getElementById("accommodationCheckOut").value,
@@ -1239,7 +1238,6 @@ taxiRemarks: document.getElementById("taxiRemarks").value,
 // ACCOMMODATION DETAILS
 // ======================================
 accommodationRequired: document.getElementById("accommodationRequired").value,
-accommodationType: document.getElementById("accommodationType").value,
 accommodationProperty: document.getElementById("accommodationProperty").value,
 accommodationCheckIn: document.getElementById("accommodationCheckIn").value,
 accommodationCheckOut: document.getElementById("accommodationCheckOut").value,
