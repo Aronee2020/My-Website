@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accommodation Booking Confirmation Voucher</title>
+    <link rel="stylesheet" href="accommodationVoucher.css">
+    <script src="accommodationVoucher.js" defer></script>
+</head>
+<body>
+
+    <div class="toolbar">
+        <button onclick="window.print()">Print / Save PDF</button>
+        <button onclick="window.close()">Close</button>
+    </div>
+
+    <main class="voucher" id="voucher">
+
+        <header class="voucher-header">
+            <div class="brand">
+                <h1>KERALA BEKAL HOUSEBOAT</h1>
+                <h3>NILESHWAR • NORTH KERALA</h3>
+                <p>Houseboat &amp; Backwater Experiences</p>
+            </div>
+            <div class="voucher-heading">
+                <h2>RESORT BOOKING<br>CONFIRMATION VOUCHER</h2>
+                <p id="confirmationNo">Confirmation Voucher No. —</p>
+                <p id="bookingStatus">Booking Status: —</p>
+            </div>
+        </header>
+
+        <section class="section">
+            <h3 class="section-title">GUEST DETAILS</h3>
+            <div class="details-grid">
+                <div class="detail"><span>Guest Name</span><strong id="guestName">—</strong></div>
+                <div class="detail"><span>Mobile Number</span><strong id="mobile">—</strong></div>
+                <div class="detail"><span>Location</span><strong id="location">—</strong></div>
+                <div class="detail"><span>Guests</span><strong id="guests">—</strong></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h3 class="section-title">RESORT &amp; STAY DETAILS</h3>
+            <div class="details-grid stay-grid">
+                <div class="detail full"><span>Property</span><strong id="property">—</strong></div>
+                <div class="detail"><span>Room Category</span><strong id="roomCategory">—</strong></div>
+                <div class="detail"><span>No. of Rooms</span><strong id="rooms">—</strong></div>
+                <div class="detail"><span>Check-in Date &amp; Time</span><strong id="checkIn">—</strong></div>
+                <div class="detail"><span>Check-out Date &amp; Time</span><strong id="checkOut">—</strong></div>
+                <div class="detail"><span>Duration</span><strong id="duration">—</strong></div>
+                <div class="detail"><span>Meal Plan</span><strong id="mealPlan">—</strong></div>
+                <div class="detail"><span>Adults</span><strong id="adults">—</strong></div>
+                <div class="detail"><span>Children</span><strong id="children">—</strong></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h3 class="section-title">TARIFF &amp; PAYMENT SUMMARY</h3>
+            <div class="payment-table">
+                <div class="payment-row">
+                    <span>Accommodation Tariff</span>
+                    <strong id="tariff">₹0.00</strong>
+                </div>
+                <div class="payment-row">
+                    <span>Tax</span>
+                    <strong id="tax">₹0.00</strong>
+                </div>
+                <div class="payment-row total">
+                    <span>Total Tariff (Including Taxes)</span>
+                    <strong id="totalTariff">₹0.00</strong>
+                </div>
+                <div class="payment-row">
+                    <span>Advance Received</span>
+                    <strong id="advance">₹0.00</strong>
+                </div>
+                <div class="payment-row balance">
+                    <span>Balance Payable</span>
+                    <strong id="balance">₹0.00</strong>
+                </div>
+                <div class="payment-row">
+                    <span>Payment Mode</span>
+                    <strong id="paymentMode">—</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="itinerary-section" id="itinerarySection">
+            <h3 class="section-title">ITINERARY / SPECIAL INSTRUCTIONS</h3>
+            <p id="itinerary">—</p>
+        </section>
+
+        <p class="important-note">
+            <strong>Important:</strong> Please present this voucher at the property reception
+            during check-in. Any additional services or expenses not included in the
+            above package will be charged separately.
+        </p>
+
+        <div class="thank-you">
+            <p>Thank you for choosing Kerala Bekal Houseboat – Nileshwar.</p>
+            <p>We look forward to assisting you and wish you a pleasant stay.</p>
+        </div>
+
+        <footer class="voucher-footer">
+            <h3>KERALA BEKAL HOUSEBOAT – NILESHWAR</h3>
+            <p>Ansariya Complex, 1st Floor, Main Bazar, Nileshwar, Kerala – 671314, India</p>
+            <p>Phone: +91 98469 57999 | Email: keralabekalhouseboat@gmail.com</p>
+            <p>Website: www.keralabekalhouseboat.com | GSTIN: 32BONPD2149R2ZK</p>
+            <div class="footer-note">
+                Booking confirmation issued by Kerala Bekal Houseboat – Nileshwar
+            </div>
+        </footer>
+
+    </main>
+</body>
+</html>
