@@ -83,11 +83,6 @@ document.addEventListener("DOMContentLoaded", function () {
     setText("guests", guestParts.join(", "));
 
     // Confirmation details
-    setText(
-        "confirmationNo",
-        "Confirmation Voucher No. " +
-        (booking.bookingId || booking.bookingNumber || booking.customerId || "—")
-    );
 
     setText(
         "bookingStatus",
