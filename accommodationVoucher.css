@@ -260,3 +260,26 @@ body {
         padding: 15mm 16mm 12mm;
     }
 }
+.confirmation-number {
+    margin-top: 8px;
+    font-size: 11px;
+    text-align: right;
+}
+
+.confirmation-number input {
+    width: 170px;
+    padding: 4px;
+    border: 1px solid #aebfc3;
+    font-size: 11px;
+    text-align: right;
+}
+
+@media print {
+    .confirmation-number input {
+        border: none;
+        border-bottom: 1px solid #777;
+        outline: none;
+        background: transparent;
+        padding: 3px;
+    }
+}
