@@ -233,7 +233,34 @@ body {
     font-weight: bold;
     color: #52666b;
 }
+/* ==========================================
+   ACCOMMODATION VOUCHER - PAGE 2
+========================================== */
 
+.cancellation-policy-page {
+    page-break-before: always;
+    break-before: page;
+    margin-top: 0;
+    min-height: 270mm;
+}
+
+.cancellation-list {
+    margin: 15px 0 25px;
+    padding-left: 25px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.cancellation-list li {
+    margin-bottom: 14px;
+    padding-left: 5px;
+}
+
+.cancellation-policy-page .thank-you {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #cbd6d9;
+}
 @page {
     size: A4 portrait;
     margin: 0;
@@ -258,6 +285,13 @@ body {
         margin: 0;
         border: none;
         padding: 15mm 16mm 12mm;
+    }
+
+    /* PAGE 2 - CANCELLATION POLICY */
+    .cancellation-policy-page {
+        page-break-before: always !important;
+        break-before: page !important;
+        min-height: 270mm;
     }
 }
 .confirmation-number {
