@@ -59,8 +59,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // Guest details
     const guestName = booking.guestName || booking.customerName || "";
     const mobile = booking.mobile || booking.contactNo || booking.phone || "";
-    const location = booking.location || booking.guestLocation || "";
-
+const location = booking.address || "";
     const adults =
         booking.accommodationAdults || booking.adults || 0;
 
